@@ -1,0 +1,2576 @@
+[
+ {
+  "id": "pm-kisan",
+  "topic": "farming",
+  "name": {
+   "en": "PM-KISAN",
+   "hi": "पीएम-किसान",
+   "te": "పీఎం-కిసాన్"
+  },
+  "benefit": {
+   "en": "₹6,000 a year for farmer families that own farmland",
+   "hi": "खेती की ज़मीन वाले किसान परिवारों को साल में ₹6,000",
+   "te": "సాగు భూమి ఉన్న రైతు కుటుంబాలకు సంవత్సరానికి ₹6,000"
+  },
+  "gate": [
+   [
+    "occupations",
+    "any",
+    [
+     "farmer"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "land_owner",
+    "eq",
+    true
+   ],
+   [
+    "income_tax_payer",
+    "eq",
+    false
+   ],
+   [
+    "govt_employee_family",
+    "eq",
+    false
+   ]
+  ],
+  "also_check": "Retired people with a pension of ₹10,000 or more a month, and practising doctors, engineers, lawyers, CAs and architects, are excluded. Land ownership is judged by a cut-off date.",
+  "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/nov/doc2021112361.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "paid income Tax in last assessment year",
+   "Rs\\.10,000/- or more"
+  ],
+  "keywords": "farmer land kisan किसान ज़मीन खेती రైతు భూమి వ్యవసాయం"
+ },
+ {
+  "id": "pm-kmy",
+  "topic": "pension",
+  "name": {
+   "en": "PM Kisan Maandhan (farmer pension)",
+   "hi": "पीएम किसान मानधन (किसान पेंशन)",
+   "te": "పీఎం కిసాన్ మాన్‌ధన్ (రైతు పెన్షన్)"
+  },
+  "benefit": {
+   "en": "₹3,000 monthly pension after age 60, if you contribute now",
+   "hi": "अभी योगदान देने पर 60 वर्ष के बाद ₹3,000 मासिक पेंशन",
+   "te": "ఇప్పుడు చందా కడితే 60 ఏళ్ల తర్వాత నెలకు ₹3,000 పెన్షన్"
+  },
+  "gate": [
+   [
+    "occupations",
+    "any",
+    [
+     "farmer"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "age",
+    "between",
+    [
+     18,
+     40
+    ]
+   ],
+   [
+    "land_owner",
+    "eq",
+    true
+   ],
+   [
+    "land_acres",
+    "lte",
+    4.94
+   ],
+   [
+    "epf_esi_nps",
+    "eq",
+    false
+   ]
+  ],
+  "also_check": "The limit is 2 hectares (about 4.94 acres). People already in PM-SYM cannot join.",
+  "source": "https://pmkmy.gov.in/page/faq",
+  "source_check": "search",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "18 to 40",
+   "2 hectare"
+  ],
+  "keywords": "farmer pension old age किसान पेंशन రైతు పెన్షన్"
+ },
+ {
+  "id": "pmfby",
+  "topic": "farming",
+  "name": {
+   "en": "PM Fasal Bima Yojana (crop insurance)",
+   "hi": "पीएम फसल बीमा योजना",
+   "te": "పీఎం ఫసల్ బీమా యోజన (పంట బీమా)"
+  },
+  "benefit": {
+   "en": "Crop insurance at a low premium against natural losses",
+   "hi": "प्राकृतिक नुकसान पर कम प्रीमियम में फसल बीमा",
+   "te": "ప్రకృతి నష్టాలకు తక్కువ ప్రీమియంతో పంట బీమా"
+  },
+  "gate": [
+   [
+    "occupations",
+    "any",
+    [
+     "farmer"
+    ]
+   ]
+  ],
+  "rules": [],
+  "also_check": "Your state must be taking part, and your crop and area must be notified for this season. Tenant farmers need tenancy or sowing papers.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304549",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "tenant farmers and sharecroppers",
+   "insurable interest"
+  ],
+  "keywords": "crop insurance loss flood drought फसल बीमा सूखा కరువు పంట బీమా నష్టం"
+ },
+ {
+  "id": "kcc",
+  "topic": "farming",
+  "name": {
+   "en": "Kisan Credit Card",
+   "hi": "किसान क्रेडिट कार्ड",
+   "te": "కిసాన్ క్రెడిట్ కార్డ్"
+  },
+  "benefit": {
+   "en": "Low-interest crop loan from a bank",
+   "hi": "बैंक से कम ब्याज पर फसल ऋण",
+   "te": "బ్యాంకు నుండి తక్కువ వడ్డీకి పంట రుణం"
+  },
+  "gate": [
+   [
+    "occupations",
+    "any",
+    [
+     "farmer"
+    ]
+   ]
+  ],
+  "rules": [],
+  "also_check": "Owners, tenant farmers and sharecroppers are covered, but the bank decides on the loan.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238004",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "tenant farmers, oral lessees, and sharecroppers"
+  ],
+  "keywords": "loan credit farmer कर्ज़ ऋण లోన్ రుణం అప్పు"
+ },
+ {
+  "id": "tg-rythu-bharosa",
+  "topic": "farming",
+  "name": {
+   "en": "Rythu Bharosa (Telangana)",
+   "hi": "रायतु भरोसा (तेलंगाना)",
+   "te": "రైతు భరోసా (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "₹6,000 per acre each crop season",
+   "hi": "हर फसल मौसम में प्रति एकड़ ₹6,000",
+   "te": "ప్రతి పంట కాలానికి ఎకరాకు ₹6,000"
+  },
+  "gate": [
+   [
+    "occupations",
+    "any",
+    [
+     "farmer"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ],
+   [
+    "land_owner",
+    "eq",
+    true
+   ]
+  ],
+  "also_check": "Only land that is actually cultivable and in the state land records is counted.",
+  "source": "https://mulugu.telangana.gov.in/scheme/rythu-bharosa-agriculture-support/",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "₹6,000 per acre",
+   "Cultivable Land Only"
+  ],
+  "keywords": "farmer investment acre రైతు ఎకరం పెట్టుబడి"
+ },
+ {
+  "id": "tg-atmeeya-bharosa",
+  "topic": "work",
+  "name": {
+   "en": "Indiramma Atmeeya Bharosa (Telangana)",
+   "hi": "इंदिरम्मा आत्मीय भरोसा (तेलंगाना)",
+   "te": "ఇందిరమ్మ ఆత్మీయ భరోసా (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "₹12,000 a year for landless farm-labour families",
+   "hi": "भूमिहीन खेत मज़दूर परिवारों को साल में ₹12,000",
+   "te": "భూమి లేని వ్యవసాయ కూలీ కుటుంబాలకు సంవత్సరానికి ₹12,000"
+  },
+  "gate": [
+   [
+    "occupations",
+    "any",
+    [
+     "farm_labourer"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ],
+   [
+    "area",
+    "eq",
+    "rural"
+   ],
+   [
+    "land_owner",
+    "eq",
+    false
+   ],
+   [
+    "has_job_card",
+    "eq",
+    true
+   ]
+  ],
+  "also_check": "The family must have worked at least 20 days under MGNREGS in 2023-24. Hyderabad district is not covered.",
+  "source": "https://tslsa.telangana.gov.in/pdf/poverty-alleviation-govt-schemes.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Landless agricultural labour households",
+   "at least 20 days"
+  ],
+  "keywords": "landless labour कूली मज़दूर కూలీ భూమి లేని"
+ },
+ {
+  "id": "vb-g-ram-g",
+  "topic": "work",
+  "name": {
+   "en": "VB-G RAM G rural work guarantee (replaced MGNREGA)",
+   "hi": "वीबी-जी राम जी ग्रामीण रोज़गार गारंटी (मनरेगा की जगह)",
+   "te": "వీబీ-జీ రామ్ జీ గ్రామీణ ఉపాధి హామీ (ఉపాధి హామీ పథకం స్థానంలో)"
+  },
+  "benefit": {
+   "en": "Up to 125 days of paid work a year for a rural family",
+   "hi": "ग्रामीण परिवार को साल में 125 दिन तक मज़दूरी का काम",
+   "te": "గ్రామీణ కుటుంబానికి సంవత్సరానికి 125 రోజుల వరకు కూలి పని"
+  },
+  "gate": [
+   [
+    "occupations",
+    "any",
+    [
+     "farm_labourer",
+     "daily_wage",
+     "unemployed",
+     "farmer"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "area",
+    "eq",
+    "rural"
+   ],
+   [
+    "age",
+    "gte",
+    18
+   ]
+  ],
+  "also_check": "The work is unskilled manual work, and the days are shared by the whole family. Register at the Gram Panchayat.",
+  "source": "https://www.pib.gov.in/FaqDetails.aspx?ModuleId=4&NoteId=158511",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "125 days"
+  ],
+  "keywords": "nrega job card village work मनरेगा काम रोज़गार ఉపాధి హామీ పని"
+ },
+ {
+  "id": "pm-vishwakarma",
+  "topic": "business",
+  "name": {
+   "en": "PM Vishwakarma",
+   "hi": "पीएम विश्वकर्मा",
+   "te": "పీఎం విశ్వకర్మ"
+  },
+  "benefit": {
+   "en": "Training, tools and loans at 5% interest for traditional artisans",
+   "hi": "पारंपरिक कारीगरों को प्रशिक्षण, औज़ार और 5% ब्याज पर ऋण",
+   "te": "సంప్రదాయ చేతివృత్తుల వారికి శిక్షణ, పనిముట్లు, 5% వడ్డీకి రుణం"
+  },
+  "gate": [
+   [
+    "occupations",
+    "any",
+    [
+     "artisan"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "age",
+    "gte",
+    18
+   ],
+   [
+    "govt_employee_family",
+    "eq",
+    false
+   ]
+  ],
+  "also_check": "Only 18 listed trades count. One person per family, and no similar government business loan in the last 5 years.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1959098",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "18 trades",
+   "Tailor"
+  ],
+  "keywords": "tailor carpenter potter barber mason tools दर्जी बढ़ई कुम्हार औज़ार దర్జీ వడ్రంగి కుమ్మరి పనిముట్లు"
+ },
+ {
+  "id": "pm-svanidhi",
+  "topic": "business",
+  "name": {
+   "en": "PM SVANidhi",
+   "hi": "पीएम स्वनिधि",
+   "te": "పీఎం స్వనిధి"
+  },
+  "benefit": {
+   "en": "Loans of ₹15,000, then ₹25,000 and ₹50,000, without security",
+   "hi": "बिना गारंटी ₹15,000, फिर ₹25,000 और ₹50,000 का ऋण",
+   "te": "హామీ లేకుండా ₹15,000, తర్వాత ₹25,000, ₹50,000 రుణం"
+  },
+  "gate": [
+   [
+    "occupations",
+    "any",
+    [
+     "street_vendor"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "age",
+    "gte",
+    18
+   ]
+  ],
+  "also_check": "You need a vending certificate or a letter of recommendation from the municipality. Villages are mostly not covered yet.",
+  "source": "https://www.mohua.gov.in/static/uploads/2026/07/12faf90fb59f6a4252ee02dd5f600bb9.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "18 years and above"
+  ],
+  "keywords": "street vendor cart loan ठेला रेहड़ी ऋण బండి వీధి వ్యాపారి లోన్"
+ },
+ {
+  "id": "pm-mudra",
+  "topic": "business",
+  "name": {
+   "en": "PM Mudra Yojana",
+   "hi": "पीएम मुद्रा योजना",
+   "te": "పీఎం ముద్ర యోజన"
+  },
+  "benefit": {
+   "en": "Business loan up to ₹20 lakh without security",
+   "hi": "बिना गारंटी ₹20 लाख तक का व्यवसाय ऋण",
+   "te": "హామీ లేకుండా ₹20 లక్షల వరకు వ్యాపార రుణం"
+  },
+  "gate": [
+   {
+    "any": [
+     [
+      "wants_business",
+      "eq",
+      true
+     ],
+     [
+      "occupations",
+      "any",
+      [
+       "business",
+       "street_vendor",
+       "artisan"
+      ]
+     ]
+    ]
+   }
+  ],
+  "rules": [
+   [
+    "age",
+    "gte",
+    18
+   ]
+  ],
+  "also_check": "The bank decides on the loan. Loans above ₹10 lakh are for people who already repaid an earlier Mudra loan. Crop farming is not covered.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2249915",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "20 lakh",
+   "non-farm"
+  ],
+  "keywords": "business loan shop start व्यापार दुकान ऋण వ్యాపారం దుకాణం లోన్"
+ },
+ {
+  "id": "pmegp",
+  "topic": "business",
+  "name": {
+   "en": "PMEGP",
+   "hi": "पीएमईजीपी",
+   "te": "పీఎంఈజీపీ"
+  },
+  "benefit": {
+   "en": "Subsidy and loan to start a new small business",
+   "hi": "नया छोटा उद्योग शुरू करने के लिए सब्सिडी और ऋण",
+   "te": "కొత్త చిన్న వ్యాపారం ప్రారంభించడానికి సబ్సిడీ, రుణం"
+  },
+  "gate": [
+   [
+    "wants_business",
+    "eq",
+    true
+   ]
+  ],
+  "rules": [
+   [
+    "age",
+    "gte",
+    18
+   ]
+  ],
+  "also_check": "Only new units qualify. Passing class 8 is needed for bigger projects (above ₹10 lakh in manufacturing or ₹5 lakh in services).",
+  "source": "https://pmegp.msme.gov.in/",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "above 18 years of age",
+   "no income ceiling"
+  ],
+  "keywords": "start business subsidy unit factory व्यवसाय सब्सिडी వ్యాపారం సబ్సిడీ పరిశ్రమ"
+ },
+ {
+  "id": "pm-internship",
+  "topic": "skills",
+  "name": {
+   "en": "PM Internship Scheme",
+   "hi": "पीएम इंटर्नशिप योजना",
+   "te": "పీఎం ఇంటర్న్‌షిప్ పథకం"
+  },
+  "benefit": {
+   "en": "Paid internship in a large company",
+   "hi": "बड़ी कंपनी में भत्ते के साथ इंटर्नशिप",
+   "te": "పెద్ద కంపెనీలో స్టైపెండ్‌తో ఇంటర్న్‌షిప్"
+  },
+  "gate": [
+   [
+    "age",
+    "between",
+    [
+     18,
+     25
+    ]
+   ]
+  ],
+  "rules": [
+   {
+    "any": [
+     [
+      "studying",
+      "eq",
+      "none"
+     ],
+     [
+      "final_year",
+      "eq",
+      true
+     ]
+    ]
+   },
+   [
+    "occupations",
+    "none",
+    [
+     "salaried",
+     "govt_employee"
+    ]
+   ],
+   [
+    "family_income",
+    "lte",
+    1200000
+   ]
+  ],
+  "also_check": "You must have passed at least class 10. Final-year students need a no-objection letter from the college. The pilot was extended only to December 2026, so check that applications are still open.",
+  "source": "https://www.ugc.gov.in/pdfnews/0696290_PMIS_Guidelines.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "18 and 25"
+  ],
+  "keywords": "internship student job experience इंटर्नशिप नौकरी ఇంటర్న్‌షిప్ ఉద్యోగం విద్యార్థి"
+ },
+ {
+  "id": "ddu-gky",
+  "topic": "skills",
+  "name": {
+   "en": "DDU-GKY skill training",
+   "hi": "डीडीयू-जीकेवाई कौशल प्रशिक्षण",
+   "te": "డీడీయూ-జీకేవై నైపుణ్య శిక్షణ"
+  },
+  "benefit": {
+   "en": "Free job training with placement help for rural youth",
+   "hi": "ग्रामीण युवाओं को मुफ़्त प्रशिक्षण और नौकरी में मदद",
+   "te": "గ్రామీణ యువతకు ఉచిత శిక్షణ, ఉద్యోగ సహాయం"
+  },
+  "gate": [
+   {
+    "any": [
+     [
+      "wants_training",
+      "eq",
+      true
+     ],
+     [
+      "occupations",
+      "any",
+      [
+       "unemployed"
+      ]
+     ]
+    ]
+   }
+  ],
+  "rules": [
+   [
+    "area",
+    "eq",
+    "rural"
+   ],
+   [
+    "bpl",
+    "eq",
+    true
+   ],
+   {
+    "any": [
+     [
+      "age",
+      "between",
+      [
+       15,
+       35
+      ]
+     ],
+     {
+      "all": [
+       [
+        "age",
+        "between",
+        [
+         15,
+         45
+        ]
+       ],
+       {
+        "any": [
+         [
+          "gender",
+          "in",
+          [
+           "female",
+           "transgender"
+          ]
+         ],
+         [
+          "disabled",
+          "eq",
+          true
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "also_check": "Families with rural job cards or self-help group members may also count as poor households.",
+  "source": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160123&ModuleId=3",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "15-35 years"
+  ],
+  "keywords": "training job village youth प्रशिक्षण नौकरी శిక్షణ ఉద్యోగం యువత"
+ },
+ {
+  "id": "pmkvy",
+  "topic": "skills",
+  "name": {
+   "en": "PM Kaushal Vikas Yojana",
+   "hi": "पीएम कौशल विकास योजना",
+   "te": "పీఎం కౌశల్ వికాస్ యోజన"
+  },
+  "benefit": {
+   "en": "Free short-term skill training and certificate",
+   "hi": "मुफ़्त अल्पकालिक कौशल प्रशिक्षण और प्रमाणपत्र",
+   "te": "ఉచిత స్వల్పకాలిక నైపుణ్య శిక్షణ, సర్టిఫికెట్"
+  },
+  "gate": [
+   {
+    "any": [
+     [
+      "wants_training",
+      "eq",
+      true
+     ],
+     [
+      "occupations",
+      "any",
+      [
+       "unemployed"
+      ]
+     ]
+    ]
+   }
+  ],
+  "rules": [
+   [
+    "age",
+    "between",
+    [
+     15,
+     45
+    ]
+   ],
+   [
+    "studying",
+    "eq",
+    "none"
+   ]
+  ],
+  "also_check": "Each course sets its own education requirement. The guidelines were written for 2022-2026, so check for current batches.",
+  "source": "https://www.msde.gov.in/static/uploads/2024/04/PMKVY-4.0-Guidelines.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "15-45 years"
+  ],
+  "keywords": "skill course certificate कौशल కోర్సు నైపుణ్యం"
+ },
+ {
+  "id": "pmjjby",
+  "topic": "insurance",
+  "name": {
+   "en": "PM Jeevan Jyoti Bima (life insurance)",
+   "hi": "पीएम जीवन ज्योति बीमा",
+   "te": "పీఎం జీవన్ జ్యోతి బీమా (జీవిత బీమా)"
+  },
+  "benefit": {
+   "en": "₹2 lakh life cover for ₹436 a year",
+   "hi": "साल में ₹436 पर ₹2 लाख का जीवन बीमा",
+   "te": "సంవత్సరానికి ₹436 తో ₹2 లక్షల జీవిత బీమా"
+  },
+  "gate": [],
+  "rules": [
+   [
+    "age",
+    "between",
+    [
+     18,
+     50
+    ]
+   ],
+   [
+    "bank_account",
+    "eq",
+    true
+   ]
+  ],
+  "also_check": "You must agree to automatic yearly payment from the account.",
+  "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1922622",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "18-50 years"
+  ],
+  "keywords": "life insurance death जीवन बीमा జీవిత బీమా"
+ },
+ {
+  "id": "pmsby",
+  "topic": "insurance",
+  "name": {
+   "en": "PM Suraksha Bima (accident insurance)",
+   "hi": "पीएम सुरक्षा बीमा",
+   "te": "పీఎం సురక్ష బీమా (ప్రమాద బీమా)"
+  },
+  "benefit": {
+   "en": "₹2 lakh accident cover for ₹20 a year",
+   "hi": "साल में ₹20 पर ₹2 लाख का दुर्घटना बीमा",
+   "te": "సంవత్సరానికి ₹20 తో ₹2 లక్షల ప్రమాద బీమా"
+  },
+  "gate": [],
+  "rules": [
+   [
+    "age",
+    "between",
+    [
+     18,
+     70
+    ]
+   ],
+   [
+    "bank_account",
+    "eq",
+    true
+   ]
+  ],
+  "also_check": "You must agree to automatic yearly payment from the account.",
+  "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1922622",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "18-70 years"
+  ],
+  "keywords": "accident insurance दुर्घटना बीमा ప్రమాద బీమా"
+ },
+ {
+  "id": "apy",
+  "topic": "pension",
+  "name": {
+   "en": "Atal Pension Yojana",
+   "hi": "अटल पेंशन योजना",
+   "te": "అటల్ పెన్షన్ యోజన"
+  },
+  "benefit": {
+   "en": "₹1,000 to ₹5,000 monthly pension after 60, if you contribute now",
+   "hi": "अभी योगदान देने पर 60 के बाद ₹1,000 से ₹5,000 मासिक पेंशन",
+   "te": "ఇప్పుడు చందా కడితే 60 తర్వాత నెలకు ₹1,000 నుండి ₹5,000 పెన్షన్"
+  },
+  "gate": [],
+  "rules": [
+   [
+    "age",
+    "between",
+    [
+     18,
+     40
+    ]
+   ],
+   [
+    "bank_account",
+    "eq",
+    true
+   ],
+   [
+    "income_tax_payer",
+    "eq",
+    false
+   ]
+  ],
+  "also_check": "Anyone who has ever paid income tax cannot join.",
+  "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1922622",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "18 to 40 years who are not income tax payers"
+  ],
+  "keywords": "pension retirement saving पेंशन పెన్షన్ పొదుపు"
+ },
+ {
+  "id": "pm-sym",
+  "topic": "pension",
+  "name": {
+   "en": "PM Shram Yogi Maandhan (worker pension)",
+   "hi": "पीएम श्रम योगी मानधन (मज़दूर पेंशन)",
+   "te": "పీఎం శ్రమ్ యోగి మాన్‌ధన్ (కార్మికుల పెన్షన్)"
+  },
+  "benefit": {
+   "en": "₹3,000 monthly pension after 60 for unorganised workers",
+   "hi": "असंगठित मज़दूरों को 60 के बाद ₹3,000 मासिक पेंशन",
+   "te": "అసంఘటిత కార్మికులకు 60 తర్వాత నెలకు ₹3,000 పెన్షన్"
+  },
+  "gate": [
+   [
+    "occupations",
+    "any",
+    [
+     "farm_labourer",
+     "daily_wage",
+     "domestic_worker",
+     "street_vendor",
+     "artisan",
+     "weaver",
+     "toddy_tapper"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "age",
+    "between",
+    [
+     18,
+     40
+    ]
+   ],
+   [
+    "personal_monthly_income",
+    "lte",
+    15000
+   ],
+   [
+    "epf_esi_nps",
+    "eq",
+    false
+   ],
+   [
+    "income_tax_payer",
+    "eq",
+    false
+   ]
+  ],
+  "also_check": "You make a monthly contribution until 60. People already in another government pension scheme cannot join.",
+  "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2108082",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "18 to 40 years",
+   "₹15,000 or less"
+  ],
+  "keywords": "worker pension मज़दूर पेंशन కార్మిక పెన్షన్"
+ },
+ {
+  "id": "pmjdy",
+  "topic": "banking",
+  "name": {
+   "en": "PM Jan Dhan bank account",
+   "hi": "पीएम जन धन खाता",
+   "te": "పీఎం జన్ ధన్ బ్యాంకు ఖాతా"
+  },
+  "benefit": {
+   "en": "Zero-balance bank account with a RuPay card",
+   "hi": "रुपे कार्ड के साथ ज़ीरो बैलेंस बैंक खाता",
+   "te": "రూపే కార్డుతో జీరో బ్యాలెన్స్ బ్యాంకు ఖాతా"
+  },
+  "gate": [
+   [
+    "bank_account",
+    "eq",
+    false
+   ]
+  ],
+  "rules": [],
+  "also_check": "Only for people with no other bank account. Children need a guardian.",
+  "source": "https://pmjdy.gov.in/scheme",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "persons not having any other account"
+  ],
+  "keywords": "open bank account बैंक खाता బ్యాంకు ఖాతా"
+ },
+ {
+  "id": "tg-family-insurance",
+  "topic": "insurance",
+  "name": {
+   "en": "Indiramma Kutumba Jeevitha Bima (Telangana)",
+   "hi": "इंदिरम्मा कुटुंब जीविता बीमा (तेलंगाना)",
+   "te": "ఇందిరమ్మ కుటుంబ జీవిత బీమా (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "₹5 lakh life cover for one member of each family",
+   "hi": "हर परिवार के एक सदस्य को ₹5 लाख का जीवन बीमा",
+   "te": "ప్రతి కుటుంబంలో ఒకరికి ₹5 లక్షల జీవిత బీమా"
+  },
+  "gate": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ]
+  ],
+  "rules": [
+   [
+    "age",
+    "between",
+    [
+     18,
+     59
+    ]
+   ]
+  ],
+  "also_check": "One person per ration card, preferably the earner. The first enrolment camps were reported to end on 18 December 2026, so ask if enrolment is still open.",
+  "source": "https://telanganatoday.com/telangana-issues-enrollment-guidelines-for-rs-5-lakh-family-life-insurance-scheme",
+  "source_check": "news",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "between 18 and 59"
+  ],
+  "keywords": "family life insurance కుటుంబ బీమా"
+ },
+ {
+  "id": "scss",
+  "topic": "savings",
+  "name": {
+   "en": "Senior Citizens' Savings Scheme",
+   "hi": "वरिष्ठ नागरिक बचत योजना",
+   "te": "సీనియర్ సిటిజన్స్ సేవింగ్స్ స్కీమ్"
+  },
+  "benefit": {
+   "en": "Safe deposit with interest paid every three months",
+   "hi": "हर तीन महीने ब्याज देने वाली सुरक्षित जमा योजना",
+   "te": "ప్రతి మూడు నెలలకు వడ్డీ ఇచ్చే సురక్షిత డిపాజిట్"
+  },
+  "gate": [
+   [
+    "age",
+    "gte",
+    55
+   ]
+  ],
+  "rules": [
+   {
+    "any": [
+     [
+      "age",
+      "gte",
+      60
+     ],
+     [
+      "occupations",
+      "any",
+      [
+       "retired"
+      ]
+     ]
+    ]
+   }
+  ],
+  "also_check": "Between 55 and 60, only people who have retired can open it, within a time limit after receiving retirement money.",
+  "source": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=62",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "60 years"
+  ],
+  "keywords": "senior deposit interest savings बचत ब्याज పొదుపు వడ్డీ"
+ },
+ {
+  "id": "ssy",
+  "topic": "savings",
+  "name": {
+   "en": "Sukanya Samriddhi Account",
+   "hi": "सुकन्या समृद्धि खाता",
+   "te": "సుకన్య సమృద్ధి ఖాతా"
+  },
+  "benefit": {
+   "en": "High-interest savings account for a daughter",
+   "hi": "बेटी के लिए अधिक ब्याज वाला बचत खाता",
+   "te": "కూతురి కోసం ఎక్కువ వడ్డీ పొదుపు ఖాతా"
+  },
+  "gate": [
+   [
+    "daughter_under_10",
+    "eq",
+    true
+   ]
+  ],
+  "rules": [],
+  "also_check": "Usually at most two daughters per family. It is a savings account: you deposit at least ₹250 a year.",
+  "source": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "age of 10 years"
+  ],
+  "keywords": "daughter girl child savings बेटी बचत కూతురు అమ్మాయి పొదుపు"
+ },
+ {
+  "id": "ignoaps",
+  "topic": "pension",
+  "name": {
+   "en": "Indira Gandhi Old Age Pension",
+   "hi": "इंदिरा गांधी वृद्धावस्था पेंशन",
+   "te": "ఇందిరా గాంధీ వృద్ధాప్య పెన్షన్"
+  },
+  "benefit": {
+   "en": "Monthly pension from the central government for poor older people",
+   "hi": "गरीब बुज़ुर्गों को केंद्र सरकार की मासिक पेंशन",
+   "te": "పేద వృద్ధులకు కేంద్ర ప్రభుత్వ నెలవారీ పెన్షన్"
+  },
+  "gate": [
+   [
+    "age",
+    "gte",
+    60
+   ]
+  ],
+  "rules": [
+   [
+    "bpl",
+    "eq",
+    true
+   ]
+  ],
+  "also_check": "States often add their own amount to this pension, so ask whether it is paid separately from the state pension.",
+  "source": "https://www.darpg.gov.in/static/uploads/2025/11/975a3176ba15ae86b7ef5407be3c4504.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "60-79 ?years"
+  ],
+  "keywords": "old age pension वृद्ध बुज़ुर्ग पेंशन వృద్ధాప్య పెన్షన్"
+ },
+ {
+  "id": "ignwps",
+  "topic": "pension",
+  "name": {
+   "en": "Indira Gandhi Widow Pension",
+   "hi": "इंदिरा गांधी विधवा पेंशन",
+   "te": "ఇందిరా గాంధీ వితంతు పెన్షన్"
+  },
+  "benefit": {
+   "en": "Monthly pension from the central government for poor widows",
+   "hi": "गरीब विधवाओं को केंद्र सरकार की मासिक पेंशन",
+   "te": "పేద వితంతువులకు కేంద్ర ప్రభుత్వ నెలవారీ పెన్షన్"
+  },
+  "gate": [
+   [
+    "marital_status",
+    "eq",
+    "widowed"
+   ]
+  ],
+  "rules": [
+   [
+    "gender",
+    "eq",
+    "female"
+   ],
+   [
+    "age",
+    "gte",
+    40
+   ],
+   [
+    "bpl",
+    "eq",
+    true
+   ]
+  ],
+  "also_check": "States often add their own amount to this pension, so ask whether it is paid separately from the state pension.",
+  "source": "https://www.darpg.gov.in/static/uploads/2025/11/975a3176ba15ae86b7ef5407be3c4504.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "widows aged 40-79"
+  ],
+  "keywords": "widow pension विधवा पेंशन వితంతు భర్త చనిపోయారు పెన్షన్"
+ },
+ {
+  "id": "igndps",
+  "topic": "pension",
+  "name": {
+   "en": "Indira Gandhi Disability Pension",
+   "hi": "इंदिरा गांधी दिव्यांग पेंशन",
+   "te": "ఇందిరా గాంధీ దివ్యాంగుల పెన్షన్"
+  },
+  "benefit": {
+   "en": "Monthly pension from the central government for severe disability",
+   "hi": "गंभीर दिव्यांगता पर केंद्र सरकार की मासिक पेंशन",
+   "te": "తీవ్ర వైకల్యం ఉన్నవారికి కేంద్ర ప్రభుత్వ నెలవారీ పెన్షన్"
+  },
+  "gate": [
+   [
+    "disabled",
+    "eq",
+    true
+   ]
+  ],
+  "rules": [
+   [
+    "disability_percent",
+    "gte",
+    80
+   ],
+   [
+    "age",
+    "gte",
+    18
+   ],
+   [
+    "bpl",
+    "eq",
+    true
+   ]
+  ],
+  "also_check": "States often add their own amount to this pension, so ask whether it is paid separately from the state pension.",
+  "source": "https://www.darpg.gov.in/static/uploads/2025/11/975a3176ba15ae86b7ef5407be3c4504.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "80%",
+   "18-79 years"
+  ],
+  "keywords": "disability pension दिव्यांग विकलांग వికలాంగ పెన్షన్"
+ },
+ {
+  "id": "tg-pension-old",
+  "topic": "pension",
+  "name": {
+   "en": "Cheyutha old age pension (Telangana)",
+   "hi": "चेयुता वृद्धावस्था पेंशन (तेलंगाना)",
+   "te": "చేయూత వృద్ధాప్య పెన్షన్ (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "Monthly pension from the Telangana government",
+   "hi": "तेलंगाना सरकार की मासिक पेंशन",
+   "te": "తెలంగాణ ప్రభుత్వ నెలవారీ పెన్షన్"
+  },
+  "gate": [
+   [
+    "age",
+    "gte",
+    57
+   ]
+  ],
+  "rules": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ],
+   {
+    "any": [
+     {
+      "all": [
+       [
+        "area",
+        "eq",
+        "rural"
+       ],
+       [
+        "family_income",
+        "lt",
+        150000
+       ]
+      ]
+     },
+     {
+      "all": [
+       [
+        "area",
+        "eq",
+        "urban"
+       ],
+       [
+        "family_income",
+        "lt",
+        200000
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "also_check": "A newspaper reported on 14 August 2026 that new old-age applications were not being accepted. Ask before applying. The monthly amount differs between sources, so confirm it at your MPDO or municipal office. Households with a car, larger land holdings or a government pension are excluded.",
+  "source": "https://tslsa.telangana.gov.in/pdf/poverty-alleviation-govt-schemes.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Age 57"
+  ],
+  "keywords": "old age వృద్ధాప్య పెన్షన్ वृद्ध पेंशन"
+ },
+ {
+  "id": "tg-pension-widow",
+  "topic": "pension",
+  "name": {
+   "en": "Cheyutha widow pension (Telangana)",
+   "hi": "चेयुता विधवा पेंशन (तेलंगाना)",
+   "te": "చేయూత వితంతు పెన్షన్ (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "Monthly pension from the Telangana government",
+   "hi": "तेलंगाना सरकार की मासिक पेंशन",
+   "te": "తెలంగాణ ప్రభుత్వ నెలవారీ పెన్షన్"
+  },
+  "gate": [
+   [
+    "marital_status",
+    "eq",
+    "widowed"
+   ]
+  ],
+  "rules": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ],
+   [
+    "gender",
+    "eq",
+    "female"
+   ],
+   [
+    "age",
+    "gte",
+    18
+   ],
+   {
+    "any": [
+     {
+      "all": [
+       [
+        "area",
+        "eq",
+        "rural"
+       ],
+       [
+        "family_income",
+        "lt",
+        150000
+       ]
+      ]
+     },
+     {
+      "all": [
+       [
+        "area",
+        "eq",
+        "urban"
+       ],
+       [
+        "family_income",
+        "lt",
+        200000
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "also_check": "You need the husband's death certificate. The monthly amount differs between sources, so confirm it at your MPDO or municipal office. Households with a car, larger land holdings or a government pension are excluded.",
+  "source": "https://tslsa.telangana.gov.in/pdf/poverty-alleviation-govt-schemes.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Widows \\(Age 18"
+  ],
+  "keywords": "widow వితంతు భర్త చనిపోయారు పెన్షన్ विधवा पेंशन"
+ },
+ {
+  "id": "tg-pension-disabled",
+  "topic": "pension",
+  "name": {
+   "en": "Cheyutha disability pension (Telangana)",
+   "hi": "चेयुता दिव्यांग पेंशन (तेलंगाना)",
+   "te": "చేయూత దివ్యాంగుల పెన్షన్ (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "Monthly pension from the Telangana government",
+   "hi": "तेलंगाना सरकार की मासिक पेंशन",
+   "te": "తెలంగాణ ప్రభుత్వ నెలవారీ పెన్షన్"
+  },
+  "gate": [
+   [
+    "disabled",
+    "eq",
+    true
+   ]
+  ],
+  "rules": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ],
+   [
+    "disability_percent",
+    "gte",
+    40
+   ],
+   {
+    "any": [
+     {
+      "all": [
+       [
+        "area",
+        "eq",
+        "rural"
+       ],
+       [
+        "family_income",
+        "lt",
+        150000
+       ]
+      ]
+     },
+     {
+      "all": [
+       [
+        "area",
+        "eq",
+        "urban"
+       ],
+       [
+        "family_income",
+        "lt",
+        200000
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "also_check": "The 40% limit comes from a district page; hearing disability was listed at a higher limit. The monthly amount differs between sources, so confirm it at your MPDO or municipal office. Households with a car, larger land holdings or a government pension are excluded.",
+  "source": "https://tslsa.telangana.gov.in/pdf/poverty-alleviation-govt-schemes.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Disabled"
+  ],
+  "keywords": "disability వికలాంగ పెన్షన్ दिव्यांग पेंशन"
+ },
+ {
+  "id": "tg-pension-weaver-tapper",
+  "topic": "pension",
+  "name": {
+   "en": "Cheyutha pension for weavers and toddy tappers (Telangana)",
+   "hi": "चेयुता बुनकर और ताड़ी निकालने वालों की पेंशन (तेलंगाना)",
+   "te": "చేయూత నేత, గీత కార్మికుల పెన్షన్ (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "Monthly pension from the Telangana government",
+   "hi": "तेलंगाना सरकार की मासिक पेंशन",
+   "te": "తెలంగాణ ప్రభుత్వ నెలవారీ పెన్షన్"
+  },
+  "gate": [
+   [
+    "occupations",
+    "any",
+    [
+     "weaver",
+     "toddy_tapper"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ],
+   [
+    "age",
+    "gte",
+    50
+   ],
+   {
+    "any": [
+     {
+      "all": [
+       [
+        "area",
+        "eq",
+        "rural"
+       ],
+       [
+        "family_income",
+        "lt",
+        150000
+       ]
+      ]
+     },
+     {
+      "all": [
+       [
+        "area",
+        "eq",
+        "urban"
+       ],
+       [
+        "family_income",
+        "lt",
+        200000
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "also_check": "The monthly amount differs between sources, so confirm it at your MPDO or municipal office. Households with a car, larger land holdings or a government pension are excluded.",
+  "source": "https://tslsa.telangana.gov.in/pdf/poverty-alleviation-govt-schemes.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Weavers \\( ?Above 50"
+  ],
+  "keywords": "weaver toddy tapper నేత గీత కార్మిక పెన్షన్ बुनकर पेंशन"
+ },
+ {
+  "id": "tg-pension-single-woman",
+  "topic": "pension",
+  "name": {
+   "en": "Cheyutha single women pension (Telangana)",
+   "hi": "चेयुता एकल महिला पेंशन (तेलंगाना)",
+   "te": "చేయూత ఒంటరి మహిళ పెన్షన్ (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "Monthly pension from the Telangana government",
+   "hi": "तेलंगाना सरकार की मासिक पेंशन",
+   "te": "తెలంగాణ ప్రభుత్వ నెలవారీ పెన్షన్"
+  },
+  "gate": [
+   [
+    "marital_status",
+    "in",
+    [
+     "divorced",
+     "separated"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ],
+   [
+    "gender",
+    "eq",
+    "female"
+   ],
+   [
+    "age",
+    "gte",
+    18
+   ],
+   {
+    "any": [
+     {
+      "all": [
+       [
+        "area",
+        "eq",
+        "rural"
+       ],
+       [
+        "family_income",
+        "lt",
+        150000
+       ]
+      ]
+     },
+     {
+      "all": [
+       [
+        "area",
+        "eq",
+        "urban"
+       ],
+       [
+        "family_income",
+        "lt",
+        200000
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "also_check": "The monthly amount differs between sources, so confirm it at your MPDO or municipal office. Households with a car, larger land holdings or a government pension are excluded.",
+  "source": "https://tslsa.telangana.gov.in/pdf/poverty-alleviation-govt-schemes.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Single Women \\(Age above 18"
+  ],
+  "keywords": "single woman divorced ఒంటరి మహిళ విడాకులు पेंशन एकल महिला"
+ },
+ {
+  "id": "ayushman-70",
+  "topic": "health",
+  "name": {
+   "en": "Ayushman Vay Vandana (age 70+)",
+   "hi": "आयुष्मान वय वंदना (70+ आयु)",
+   "te": "ఆయుష్మాన్ వయ వందన (70+ వయసు)"
+  },
+  "benefit": {
+   "en": "Free hospital treatment up to ₹5 lakh a year, at any income",
+   "hi": "किसी भी आय पर साल में ₹5 लाख तक मुफ़्त इलाज",
+   "te": "ఆదాయంతో సంబంధం లేకుండా సంవత్సరానికి ₹5 లక్షల వరకు ఉచిత వైద్యం"
+  },
+  "gate": [
+   [
+    "age",
+    "gte",
+    70
+   ]
+  ],
+  "rules": [],
+  "also_check": "Age is taken from Aadhaar. People in CGHS, ECHS or similar schemes must choose one.",
+  "source": "https://cgrms.nha.gov.in/FAQVayVandana.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "70 years or"
+  ],
+  "keywords": "hospital treatment health card इलाज अस्पताल ఆసుపత్రి వైద్యం చికిత్స"
+ },
+ {
+  "id": "pmmvy",
+  "topic": "women",
+  "name": {
+   "en": "PM Matru Vandana Yojana",
+   "hi": "पीएम मातृ वंदना योजना",
+   "te": "పీఎం మాతృ వందన యోజన"
+  },
+  "benefit": {
+   "en": "₹5,000 for the first child; ₹6,000 for the second if a girl",
+   "hi": "पहले बच्चे पर ₹5,000; दूसरी संतान बेटी हो तो ₹6,000",
+   "te": "మొదటి బిడ్డకు ₹5,000; రెండో బిడ్డ అమ్మాయి అయితే ₹6,000"
+  },
+  "gate": [
+   [
+    "pregnant",
+    "eq",
+    true
+   ]
+  ],
+  "rules": [
+   [
+    "age",
+    "between",
+    [
+     18,
+     54
+    ]
+   ],
+   [
+    "child_number",
+    "between",
+    [
+     1,
+     2
+    ]
+   ],
+   {
+    "any": [
+     [
+      "social_category",
+      "in",
+      [
+       "SC",
+       "ST"
+      ]
+     ],
+     [
+      "bpl",
+      "eq",
+      true
+     ],
+     [
+      "disability_percent",
+      "gte",
+      40
+     ],
+     [
+      "has_job_card",
+      "eq",
+      true
+     ],
+     [
+      "family_income",
+      "lt",
+      800000
+     ]
+    ]
+   }
+  ],
+  "also_check": "The minimum age is 18 years and 7 months. For a second child, it is paid only if the baby is a girl. Government employees are excluded.",
+  "source": "https://pmmvy.wcd.gov.in/Home/FrequentlyAskedQuestions",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "8 Lakh per annum",
+   "18 years"
+  ],
+  "keywords": "pregnant baby maternity गर्भवती बच्चा గర్భిణీ గర్భవతి బిడ్డ"
+ },
+ {
+  "id": "pmuy",
+  "topic": "women",
+  "name": {
+   "en": "PM Ujjwala Yojana",
+   "hi": "पीएम उज्ज्वला योजना",
+   "te": "పీఎం ఉజ్వల యోజన"
+  },
+  "benefit": {
+   "en": "Free LPG gas connection, first refill and stove",
+   "hi": "मुफ़्त एलपीजी कनेक्शन, पहला सिलेंडर और चूल्हा",
+   "te": "ఉచిత గ్యాస్ కనెక్షన్, మొదటి సిలిండర్, స్టవ్"
+  },
+  "gate": [
+   [
+    "has_lpg",
+    "eq",
+    false
+   ]
+  ],
+  "rules": [
+   [
+    "gender",
+    "eq",
+    "female"
+   ],
+   [
+    "age",
+    "gte",
+    18
+   ]
+  ],
+  "also_check": "You must declare that the household is poor, and nobody in it may already have an LPG connection.",
+  "source": "https://www.pmuy.gov.in/faq.html",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Adult woman from poor household"
+  ],
+  "keywords": "gas connection cylinder stove गैस चूल्हा గ్యాస్ పొయ్యి"
+ },
+ {
+  "id": "tg-free-bus",
+  "topic": "women",
+  "name": {
+   "en": "Mahalakshmi free bus travel (Telangana)",
+   "hi": "महालक्ष्मी मुफ़्त बस यात्रा (तेलंगाना)",
+   "te": "మహాలక్ష్మి ఉచిత బస్సు ప్రయాణం (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "Free travel in state RTC buses",
+   "hi": "राज्य आरटीसी बसों में मुफ़्त यात्रा",
+   "te": "ఆర్టీసీ బస్సుల్లో ఉచిత ప్రయాణం"
+  },
+  "gate": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ]
+  ],
+  "rules": [
+   [
+    "gender",
+    "in",
+    [
+     "female",
+     "transgender"
+    ]
+   ]
+  ],
+  "also_check": "Carry your Aadhaar card. It covers ordinary and express services inside the state.",
+  "source": "https://wanaparthy.telangana.gov.in/scheme/mahalakshmi-scheme/",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "travel for free"
+  ],
+  "keywords": "bus travel బస్సు ప్రయాణం बस"
+ },
+ {
+  "id": "tg-gas-500",
+  "topic": "women",
+  "name": {
+   "en": "Mahalakshmi ₹500 gas cylinder (Telangana)",
+   "hi": "महालक्ष्मी ₹500 गैस सिलेंडर (तेलंगाना)",
+   "te": "మహాలక్ష్మి ₹500 గ్యాస్ సిలిండర్ (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "Cooking gas cylinder for ₹500",
+   "hi": "₹500 में रसोई गैस सिलेंडर",
+   "te": "₹500 కే వంట గ్యాస్ సిలిండర్"
+  },
+  "gate": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ]
+  ],
+  "rules": [
+   [
+    "bpl",
+    "eq",
+    true
+   ],
+   [
+    "has_lpg",
+    "eq",
+    true
+   ]
+  ],
+  "also_check": "The district page also lists a family income limit of ₹2 lakh a year.",
+  "source": "https://wanaparthy.telangana.gov.in/scheme/mahalakshmi-scheme/",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "₹500 per cylinder"
+  ],
+  "keywords": "gas cylinder గ్యాస్ సిలిండర్ गैस सिलेंडर"
+ },
+ {
+  "id": "tg-kalyana-lakshmi",
+  "topic": "women",
+  "name": {
+   "en": "Kalyana Lakshmi / Shaadi Mubarak (Telangana)",
+   "hi": "कल्याण लक्ष्मी / शादी मुबारक (तेलंगाना)",
+   "te": "కళ్యాణ లక్ష్మి / షాదీ ముబారక్ (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "₹1,00,116 for a daughter's marriage",
+   "hi": "बेटी की शादी के लिए ₹1,00,116",
+   "te": "కూతురి పెళ్లికి ₹1,00,116"
+  },
+  "gate": [
+   [
+    "marriage_planned",
+    "eq",
+    true
+   ]
+  ],
+  "rules": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ],
+   {
+    "any": [
+     {
+      "all": [
+       {
+        "any": [
+         [
+          "social_category",
+          "in",
+          [
+           "SC",
+           "ST"
+          ]
+         ],
+         [
+          "minority",
+          "eq",
+          true
+         ]
+        ]
+       },
+       [
+        "family_income",
+        "lte",
+        200000
+       ]
+      ]
+     },
+     {
+      "all": [
+       [
+        "social_category",
+        "in",
+        [
+         "OBC",
+         "EBC"
+        ]
+       ],
+       [
+        "area",
+        "eq",
+        "urban"
+       ],
+       [
+        "family_income",
+        "lte",
+        200000
+       ]
+      ]
+     },
+     {
+      "all": [
+       [
+        "social_category",
+        "in",
+        [
+         "OBC",
+         "EBC"
+        ]
+       ],
+       [
+        "area",
+        "eq",
+        "rural"
+       ],
+       [
+        "family_income",
+        "lte",
+        150000
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "also_check": "The bride must be 18 or older and living in Telangana.",
+  "source": "https://suryapet.telangana.gov.in/scheme/kalyana-lakshmi-scheme/",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "INR 1.5 Lakh"
+  ],
+  "keywords": "marriage daughter wedding शादी बेटी పెళ్లి వివాహం కూతురు"
+ },
+ {
+  "id": "pmay-urban",
+  "topic": "housing",
+  "name": {
+   "en": "PM Awas Yojana - Urban 2.0",
+   "hi": "पीएम आवास योजना - शहरी 2.0",
+   "te": "పీఎం ఆవాస్ యోజన - అర్బన్ 2.0"
+  },
+  "benefit": {
+   "en": "Help to build, buy or rent a house in a town",
+   "hi": "शहर में घर बनाने, खरीदने या किराए पर लेने में मदद",
+   "te": "పట్టణంలో ఇల్లు కట్టుకోవడానికి, కొనడానికి లేదా అద్దెకు సహాయం"
+  },
+  "gate": [
+   [
+    "owns_pucca_house",
+    "eq",
+    false
+   ]
+  ],
+  "rules": [
+   [
+    "area",
+    "eq",
+    "urban"
+   ],
+   [
+    "family_income",
+    "lte",
+    900000
+   ]
+  ],
+  "also_check": "No one in the family may own a pucca house anywhere in India. Above ₹3 lakh income, help is mainly through loan interest.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2043924",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "no pucca house anywhere",
+   "₹9 lakh"
+  ],
+  "keywords": "house home build rent घर मकान ఇల్లు గృహం అద్దె"
+ },
+ {
+  "id": "pmay-gramin",
+  "topic": "housing",
+  "name": {
+   "en": "PM Awas Yojana - Gramin",
+   "hi": "पीएम आवास योजना - ग्रामीण",
+   "te": "పీఎం ఆవాస్ యోజన - గ్రామీణ్"
+  },
+  "benefit": {
+   "en": "₹1.2 lakh to build a house in a village",
+   "hi": "गाँव में घर बनाने के लिए ₹1.2 लाख",
+   "te": "గ్రామంలో ఇల్లు కట్టుకోవడానికి ₹1.2 లక్షలు"
+  },
+  "gate": [
+   [
+    "owns_pucca_house",
+    "eq",
+    false
+   ]
+  ],
+  "rules": [
+   [
+    "area",
+    "eq",
+    "rural"
+   ],
+   [
+    "personal_monthly_income",
+    "lte",
+    15000
+   ],
+   [
+    "income_tax_payer",
+    "eq",
+    false
+   ],
+   [
+    "govt_employee_family",
+    "eq",
+    false
+   ]
+  ],
+  "also_check": "Families with a car or tractor, a Kisan Credit Card limit of ₹50,000 or more, or larger land holdings are excluded. Houses go to people on the government's survey list.",
+  "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2080091",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Rs\\.15,000 per month",
+   "2.5 acres or more"
+  ],
+  "keywords": "house home village घर मकान गाँव ఇల్లు గ్రామం"
+ },
+ {
+  "id": "pm-surya-ghar",
+  "topic": "housing",
+  "name": {
+   "en": "PM Surya Ghar (rooftop solar)",
+   "hi": "पीएम सूर्य घर (छत पर सोलर)",
+   "te": "పీఎం సూర్య ఘర్ (ఇంటి పైకప్పు సోలార్)"
+  },
+  "benefit": {
+   "en": "Up to ₹78,000 subsidy for solar panels on your roof",
+   "hi": "छत पर सोलर पैनल के लिए ₹78,000 तक सब्सिडी",
+   "te": "ఇంటి పైకప్పుపై సోలార్ ప్యానెల్స్‌కు ₹78,000 వరకు సబ్సిడీ"
+  },
+  "gate": [
+   [
+    "owns_house",
+    "eq",
+    true
+   ]
+  ],
+  "rules": [],
+  "also_check": "The roof must suit solar panels, you need an electricity connection, and you must not have taken another solar subsidy.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010674",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Must own a house with a roof"
+  ],
+  "keywords": "solar electricity bill roof बिजली सोलर కరెంట్ సోలార్ బిల్లు"
+ },
+ {
+  "id": "tg-gruha-jyothi",
+  "topic": "housing",
+  "name": {
+   "en": "Gruha Jyothi (Telangana)",
+   "hi": "गृह ज्योति (तेलंगाना)",
+   "te": "గృహ జ్యోతి (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "Free electricity up to 200 units a month",
+   "hi": "महीने में 200 यूनिट तक मुफ़्त बिजली",
+   "te": "నెలకు 200 యూనిట్ల వరకు ఉచిత కరెంట్"
+  },
+  "gate": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ]
+  ],
+  "rules": [
+   [
+    "bpl",
+    "eq",
+    true
+   ],
+   [
+    "electricity_units",
+    "lte",
+    200
+   ]
+  ],
+  "also_check": "If you use more than 200 units in a month, that month is charged.",
+  "source": "https://wanaparthy.telangana.gov.in/scheme/gruha-jyothi-scheme/",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "200 units"
+  ],
+  "keywords": "electricity current bill కరెంట్ బిల్లు విద్యుత్ बिजली बिल"
+ },
+ {
+  "id": "adip",
+  "topic": "disability",
+  "name": {
+   "en": "ADIP aids for people with disabilities",
+   "hi": "एडिप - दिव्यांगों को सहायक उपकरण",
+   "te": "అడిప్ - దివ్యాంగులకు సహాయక పరికరాలు"
+  },
+  "benefit": {
+   "en": "Free or half-price wheelchair, hearing aid and other devices",
+   "hi": "व्हीलचेयर, श्रवण यंत्र आदि मुफ़्त या आधी कीमत पर",
+   "te": "వీల్‌చైర్, వినికిడి యంత్రం వంటివి ఉచితంగా లేదా సగం ధరకు"
+  },
+  "gate": [
+   [
+    "disabled",
+    "eq",
+    true
+   ]
+  ],
+  "rules": [
+   [
+    "disability_percent",
+    "gte",
+    40
+   ],
+   [
+    "family_income",
+    "lte",
+    360000
+   ]
+  ],
+  "also_check": "Free up to ₹22,500 monthly family income, half price up to ₹30,000. You need a UDID card or enrolment number.",
+  "source": "https://depwd.gov.in/en/adip-scheme/",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "at least 40% disability",
+   "30,000"
+  ],
+  "keywords": "wheelchair hearing aid device व्हीलचेयर వీల్‌చైర్ వినికిడి యంత్రం"
+ },
+ {
+  "id": "vayoshri",
+  "topic": "health",
+  "name": {
+   "en": "Rashtriya Vayoshri Yojana",
+   "hi": "राष्ट्रीय वयोश्री योजना",
+   "te": "రాష్ట్రీయ వయోశ్రీ యోజన"
+  },
+  "benefit": {
+   "en": "Free walking sticks, hearing aids, spectacles and similar devices",
+   "hi": "मुफ़्त छड़ी, श्रवण यंत्र, चश्मा आदि",
+   "te": "ఉచితంగా చేతికర్ర, వినికిడి యంత్రం, కళ్లద్దాలు మొదలైనవి"
+  },
+  "gate": [
+   [
+    "age",
+    "gte",
+    60
+   ]
+  ],
+  "rules": [
+   {
+    "any": [
+     [
+      "bpl",
+      "eq",
+      true
+     ],
+     [
+      "personal_monthly_income",
+      "lte",
+      15000
+     ]
+    ]
+   }
+  ],
+  "also_check": "Only for age-related problems such as weak hearing, sight or walking. Given at assessment camps.",
+  "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1944673",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Rs\\.15000"
+  ],
+  "keywords": "walking stick hearing aid spectacles चश्मा छड़ी కళ్లద్దాలు చేతికర్ర"
+ },
+ {
+  "id": "pm-usp",
+  "topic": "education",
+  "name": {
+   "en": "PM-USP college scholarship",
+   "hi": "पीएम-यूएसपी कॉलेज छात्रवृत्ति",
+   "te": "పీఎం-యూఎస్‌పీ కాలేజీ స్కాలర్‌షిప్"
+  },
+  "benefit": {
+   "en": "Yearly scholarship for high scorers in class 12",
+   "hi": "12वीं में अच्छे अंक वालों को वार्षिक छात्रवृत्ति",
+   "te": "ఇంటర్‌లో మంచి మార్కులు వచ్చినవారికి వార్షిక స్కాలర్‌షిప్"
+  },
+  "gate": [
+   [
+    "studying",
+    "eq",
+    "ug"
+   ]
+  ],
+  "rules": [
+   [
+    "family_income",
+    "lte",
+    450000
+   ]
+  ],
+  "also_check": "You must be above the 80th percentile of your board in class 12, in a regular degree course, with no other scholarship or fee reimbursement.",
+  "source": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "80th percentile",
+   "4\\.5 lakh"
+  ],
+  "keywords": "college degree scholarship छात्रवृत्ति कॉलेज స్కాలర్‌షిప్ కాలేజీ డిగ్రీ"
+ },
+ {
+  "id": "pm-vidyalaxmi",
+  "topic": "education",
+  "name": {
+   "en": "PM Vidyalaxmi education loan",
+   "hi": "पीएम विद्यालक्ष्मी शिक्षा ऋण",
+   "te": "పీఎం విద్యాలక్ష్మి విద్యా రుణం"
+  },
+  "benefit": {
+   "en": "Education loan without security, with 3% interest support",
+   "hi": "बिना गारंटी शिक्षा ऋण, 3% ब्याज सहायता के साथ",
+   "te": "హామీ లేకుండా విద్యా రుణం, 3% వడ్డీ సహాయంతో"
+  },
+  "gate": [
+   [
+    "studying",
+    "in",
+    [
+     "diploma",
+     "ug",
+     "pg"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "family_income",
+    "lte",
+    800000
+   ]
+  ],
+  "also_check": "Only for listed high-ranking institutions and merit admission, not management quota. The loan is available above ₹8 lakh income too, without interest support.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290972",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "3% interest subvention",
+   "management quota|8 lakh"
+  ],
+  "keywords": "education loan fees शिक्षा ऋण फीस విద్యా రుణం ఫీజు లోన్"
+ },
+ {
+  "id": "yasasvi-pre",
+  "topic": "education",
+  "name": {
+   "en": "PM-YASASVI class 9-10 scholarship",
+   "hi": "पीएम-यशस्वी कक्षा 9-10 छात्रवृत्ति",
+   "te": "పీఎం-యశస్వి 9-10 తరగతి స్కాలర్‌షిప్"
+  },
+  "benefit": {
+   "en": "₹4,000 a year for OBC, EBC and DNT students",
+   "hi": "ओबीसी, ईबीसी और डीएनटी छात्रों को साल में ₹4,000",
+   "te": "ఓబీసీ, ఈబీసీ, డీఎన్‌టీ విద్యార్థులకు సంవత్సరానికి ₹4,000"
+  },
+  "gate": [
+   [
+    "studying",
+    "eq",
+    "class_9_10"
+   ]
+  ],
+  "rules": [
+   [
+    "social_category",
+    "in",
+    [
+     "OBC",
+     "EBC",
+     "DNT"
+    ]
+   ],
+   [
+    "govt_school",
+    "eq",
+    true
+   ],
+   [
+    "family_income",
+    "lte",
+    250000
+   ]
+  ],
+  "also_check": "Apply through the portal used by your state.",
+  "source": "https://www.dosje.gov.in/schemes-and-services/pm-young-achievers-scholarship-award-scheme-for-vibrant-india-for-obcs-and-others-pm-yasasvi/",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Classes IX and X in Government schools",
+   "₹2.50 lakh"
+  ],
+  "keywords": "school scholarship bc छात्रवृत्ति స్కూల్ స్కాలర్‌షిప్ బీసీ"
+ },
+ {
+  "id": "yasasvi-post",
+  "topic": "education",
+  "name": {
+   "en": "PM-YASASVI post-matric scholarship",
+   "hi": "पीएम-यशस्वी पोस्ट-मैट्रिक छात्रवृत्ति",
+   "te": "పీఎం-యశస్వి పోస్ట్ మెట్రిక్ స్కాలర్‌షిప్"
+  },
+  "benefit": {
+   "en": "Fee and allowance support for OBC, EBC and DNT students after class 10",
+   "hi": "10वीं के बाद ओबीसी, ईबीसी, डीएनटी छात्रों को फीस और भत्ता",
+   "te": "10వ తరగతి తర్వాత ఓబీసీ, ఈబీసీ, డీఎన్‌టీ విద్యార్థులకు ఫీజు, భత్యం"
+  },
+  "gate": [
+   [
+    "studying",
+    "in",
+    [
+     "class_11_12",
+     "diploma",
+     "ug",
+     "pg"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "social_category",
+    "in",
+    [
+     "OBC",
+     "EBC",
+     "DNT"
+    ]
+   ],
+   [
+    "family_income",
+    "lte",
+    250000
+   ]
+  ],
+  "also_check": "Your state may set its own lower limit and portal (in Telangana, ePASS).",
+  "source": "https://www.dosje.gov.in/schemes-and-services/pm-young-achievers-scholarship-award-scheme-for-vibrant-india-for-obcs-and-others-pm-yasasvi/",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Post-Matric Scholarship for OBC",
+   "₹2.50 lakh"
+  ],
+  "keywords": "college fee scholarship bc फीस छात्रवृत्ति ఫీజు రీయింబర్స్‌మెంట్ స్కాలర్‌షిప్ బీసీ"
+ },
+ {
+  "id": "post-matric-sc",
+  "topic": "education",
+  "name": {
+   "en": "Post-matric scholarship for SC students",
+   "hi": "अनुसूचित जाति पोस्ट-मैट्रिक छात्रवृत्ति",
+   "te": "ఎస్సీ విద్యార్థుల పోస్ట్ మెట్రిక్ స్కాలర్‌షిప్"
+  },
+  "benefit": {
+   "en": "Fee and allowance support after class 10",
+   "hi": "10वीं के बाद फीस और भत्ता",
+   "te": "10వ తరగతి తర్వాత ఫీజు, భత్యం"
+  },
+  "gate": [
+   [
+    "studying",
+    "in",
+    [
+     "class_11_12",
+     "diploma",
+     "ug",
+     "pg"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "social_category",
+    "eq",
+    "SC"
+   ],
+   [
+    "family_income",
+    "lte",
+    250000
+   ]
+  ],
+  "also_check": "Apply through your state portal (in Telangana, ePASS).",
+  "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2209488",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "not exceeding ₹2.50 lakh"
+  ],
+  "keywords": "sc college fee scholarship फीस छात्रवृत्ति ఎస్సీ ఫీజు స్కాలర్‌షిప్"
+ },
+ {
+  "id": "post-matric-st",
+  "topic": "education",
+  "name": {
+   "en": "Post-matric scholarship for ST students",
+   "hi": "अनुसूचित जनजाति पोस्ट-मैट्रिक छात्रवृत्ति",
+   "te": "ఎస్టీ విద్యార్థుల పోస్ట్ మెట్రిక్ స్కాలర్‌షిప్"
+  },
+  "benefit": {
+   "en": "Fee and allowance support after class 10",
+   "hi": "10वीं के बाद फीस और भत्ता",
+   "te": "10వ తరగతి తర్వాత ఫీజు, భత్యం"
+  },
+  "gate": [
+   [
+    "studying",
+    "in",
+    [
+     "class_11_12",
+     "diploma",
+     "ug",
+     "pg"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "social_category",
+    "eq",
+    "ST"
+   ],
+   [
+    "family_income",
+    "lte",
+    250000
+   ]
+  ],
+  "also_check": "Apply through your state portal (in Telangana, ePASS).",
+  "source": "https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20ST%20Students_scheme.pdf",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Rs\\.2\\.50 lakh"
+  ],
+  "keywords": "st tribal college fee scholarship फीस छात्रवृत्ति ఎస్టీ గిరిజన ఫీజు స్కాలర్‌షిప్"
+ },
+ {
+  "id": "pre-matric-sc",
+  "topic": "education",
+  "name": {
+   "en": "Pre-matric scholarship for SC students",
+   "hi": "अनुसूचित जाति प्री-मैट्रिक छात्रवृत्ति",
+   "te": "ఎస్సీ విద్యార్థుల ప్రీ మెట్రిక్ స్కాలర్‌షిప్"
+  },
+  "benefit": {
+   "en": "Yearly support in classes 9 and 10",
+   "hi": "कक्षा 9 और 10 में वार्षिक सहायता",
+   "te": "9, 10 తరగతుల్లో వార్షిక సహాయం"
+  },
+  "gate": [
+   [
+    "studying",
+    "eq",
+    "class_9_10"
+   ]
+  ],
+  "rules": [
+   [
+    "social_category",
+    "eq",
+    "SC"
+   ],
+   [
+    "family_income",
+    "lte",
+    250000
+   ]
+  ],
+  "also_check": "Apply through your state portal or the National Scholarship Portal.",
+  "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2209488",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Classes IX–X with a parental income ceiling of ₹2.50 lakh"
+  ],
+  "keywords": "sc school scholarship छात्रवृत्ति ఎస్సీ స్కూల్ స్కాలర్‌షిప్"
+ },
+ {
+  "id": "nmmss",
+  "topic": "education",
+  "name": {
+   "en": "National Means-cum-Merit Scholarship",
+   "hi": "राष्ट्रीय साधन-सह-योग्यता छात्रवृत्ति",
+   "te": "నేషనల్ మీన్స్ కమ్ మెరిట్ స్కాలర్‌షిప్"
+  },
+  "benefit": {
+   "en": "₹12,000 a year from class 9 to 12",
+   "hi": "कक्षा 9 से 12 तक साल में ₹12,000",
+   "te": "9 నుండి 12 తరగతి వరకు సంవత్సరానికి ₹12,000"
+  },
+  "gate": [
+   [
+    "studying",
+    "in",
+    [
+     "class_8",
+     "class_9_10"
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    "govt_school",
+    "eq",
+    true
+   ],
+   [
+    "family_income",
+    "lte",
+    350000
+   ]
+  ],
+  "also_check": "You must pass a selection test, normally taken in class 8, with at least 55% in class 7 (50% for SC/ST). New scholarships start in class 9.",
+  "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330936",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "₹3\\.50 lakh",
+   "Class VII"
+  ],
+  "keywords": "school merit exam scholarship छात्रवृत्ति परीक्षा స్కూల్ పరీక్ష స్కాలర్‌షిప్"
+ },
+ {
+  "id": "tg-overseas-sc-st",
+  "topic": "education",
+  "name": {
+   "en": "Ambedkar Overseas Vidya Nidhi (Telangana)",
+   "hi": "अंबेडकर ओवरसीज़ विद्या निधि (तेलंगाना)",
+   "te": "అంబేద్కర్ ఓవర్సీస్ విద్యా నిధి (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "Up to ₹20 lakh to study abroad, for SC and ST students",
+   "hi": "एससी-एसटी छात्रों को विदेश में पढ़ाई के लिए ₹20 लाख तक",
+   "te": "ఎస్సీ, ఎస్టీ విద్యార్థులకు విదేశీ చదువుకు ₹20 లక్షల వరకు"
+  },
+  "gate": [
+   [
+    "wants_study_abroad",
+    "eq",
+    true
+   ]
+  ],
+  "rules": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ],
+   [
+    "social_category",
+    "in",
+    [
+     "SC",
+     "ST"
+    ]
+   ],
+   [
+    "family_income",
+    "lt",
+    500000
+   ]
+  ],
+  "also_check": "You need 60% in graduation, test scores such as GRE and IELTS, and admission in a listed country. One child per family.",
+  "source": "https://telanganaepass.cgg.gov.in/OverseasLinks.jsp",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "less than 5 lakhs",
+   "60% in Graduation"
+  ],
+  "keywords": "abroad foreign study masters विदेश पढ़ाई విదేశీ చదువు"
+ },
+ {
+  "id": "tg-overseas-minority",
+  "topic": "education",
+  "name": {
+   "en": "CM's Overseas Scholarship for Minorities (Telangana)",
+   "hi": "अल्पसंख्यक ओवरसीज़ छात्रवृत्ति (तेलंगाना)",
+   "te": "మైనారిటీల సీఎం ఓవర్సీస్ స్కాలర్‌షిప్ (తెలంగాణ)"
+  },
+  "benefit": {
+   "en": "Up to ₹20 lakh to study abroad, for minority students",
+   "hi": "अल्पसंख्यक छात्रों को विदेश में पढ़ाई के लिए ₹20 लाख तक",
+   "te": "మైనారిటీ విద్యార్థులకు విదేశీ చదువుకు ₹20 లక్షల వరకు"
+  },
+  "gate": [
+   [
+    "wants_study_abroad",
+    "eq",
+    true
+   ]
+  ],
+  "rules": [
+   [
+    "state",
+    "eq",
+    "telangana"
+   ],
+   [
+    "minority",
+    "eq",
+    true
+   ],
+   [
+    "family_income",
+    "lt",
+    500000
+   ]
+  ],
+  "also_check": "You need 60% in graduation, test scores such as GRE and IELTS, and admission in a listed country. One child per family.",
+  "source": "https://telanganaepass.cgg.gov.in/OverseasLinks.jsp",
+  "source_check": "page",
+  "last_checked": "2026-12-28",
+  "proof": [
+   "Minorities",
+   "less than 5 lakhs"
+  ],
+  "keywords": "abroad foreign study muslim christian विदेश पढ़ाई విదేశీ చదువు మైనారిటీ"
+ }
+]

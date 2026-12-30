@@ -1,0 +1,47 @@
+all documents en missed: ['pmay-gramin', 'pm-kisan']
+all documents hi missed: ['pmay-gramin', 'pm-kisan']
+all documents te missed: ['pm-kisan', 'pm-vidyalaxmi']
+one scheme chosen en missed: ['pmay-gramin']
+one scheme chosen hi missed: ['pmay-gramin', 'pm-kisan']
+one scheme chosen te missed: ['pm-kisan', 'pm-vidyalaxmi']
+{
+ "split": "test",
+ "questions": 16,
+ "languages": 3,
+ "all documents | words": {
+  "en": 14,
+  "hi": 0,
+  "te": 0,
+  "all": "14/48"
+ },
+ "all documents | meaning": {
+  "en": 13,
+  "hi": 14,
+  "te": 14,
+  "all": "41/48"
+ },
+ "all documents | both": {
+  "en": 14,
+  "hi": 14,
+  "te": 14,
+  "all": "42/48"
+ },
+ "one scheme chosen | words": {
+  "en": 14,
+  "hi": 0,
+  "te": 0,
+  "all": "14/48"
+ },
+ "one scheme chosen | meaning": {
+  "en": 14,
+  "hi": 14,
+  "te": 14,
+  "all": "42/48"
+ },
+ "one scheme chosen | both": {
+  "en": 15,
+  "hi": 14,
+  "te": 14,
+  "all": "43/48"
+ }
+}

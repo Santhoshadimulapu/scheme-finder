@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scheme Finder</title>
+<style>
+:root{--ink:#14213d;--soft:#55617a;--line:#d3dae6;--bg:#f3f6fb;--card:#fff;--brand:#1d4e9e;--yes:#12704a;--ask:#8a5a00;--no:#a03232}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Noto Sans","Nirmala UI","Noto Sans Telugu","Noto Sans Devanagari",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1{font-size:26px;line-height:1.25;margin:0}h2{font-size:20px;margin:32px 0 10px}h3{font-size:18px;margin:0}
+p{margin:8px 0}.soft{color:var(--soft);font-size:15px}
+button,select,input,textarea{font:inherit;color:inherit}
+textarea{width:100%;min-height:120px;padding:12px;border:1px solid #8794ad;border-radius:8px;background:var(--card);resize:vertical}
+input,select{padding:9px 10px;border:1px solid #8794ad;border-radius:8px;background:var(--card);min-height:44px;max-width:100%}
+.main{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:11px 22px;font-weight:600;min-height:44px;cursor:pointer}
+.main:disabled{opacity:.6;cursor:wait}
+.plain{background:var(--card);border:1px solid #8794ad;border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
+.langs{display:flex;gap:6px}.langs button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+:focus-visible{outline:3px solid #f0a202;outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:4px 4px 4px 12px;display:flex;align-items:center;gap:4px;font-size:15px}
+.facts button{border:0;background:none;min-width:36px;min-height:36px;cursor:pointer;font-size:18px;color:var(--soft)}
+.ask{background:#e6edf9;border-radius:10px;padding:14px 16px}.ask label{display:block;font-weight:600}
+.field{margin:12px 0}
+.scheme{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0}
+.scheme p{margin:4px 0}.scheme ul{list-style:none;padding:0;margin:8px 0;font-size:15px}
+.yes{color:var(--yes)}.asks{color:var(--ask)}.no{color:var(--no)}
+details summary{cursor:pointer;padding:6px 0;font-weight:600;color:var(--brand)}
+a{color:var(--brand)}blockquote{margin:8px 0;padding:8px 12px;background:var(--bg);border-radius:8px;font-size:15px}
+.q{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.q input{flex:1 1 220px;min-width:0}.warn{background:#fff3d6;border-radius:8px;padding:10px 12px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="title"></h1><div class="langs" id="langs" role="group" aria-label="Language"></div></header>
+<p id="intro"></p>
+<form id="form">
+<label for="text" id="textLabel" style="font-weight:600"></label>
+<textarea id="text" maxlength="1500" required minlength="3"></textarea>
+<p class="soft" id="privacy"></p>
+<div class="row"><button class="main" id="go"></button><button type="button" class="plain" id="example"></button></div>
+</form>
+<p id="message" class="warn" role="status" hidden></p>
+<div id="out" aria-live="polite"></div>
+<section id="ask"></section>
+</main>
+<script>
+const UI={
+en:{askTitle:"Ask about a scheme",askHint:"For example: which documents are needed?",askGo:"Ask",askAll:"Ask about any scheme",askBusy:"Searching the official documents…",quotes:"From the official document",nf:"The official documents we have do not clearly answer this. Read the source page or ask the office.",passages:"The AI answer is not available. These are the closest passages from the official documents (in English):",not_ready:"The official documents are not set up yet. Run scripts/build_corpus.py.",title:"Find government schemes",intro:"Describe your situation in your own words. We check it against the rules of central and Telangana government schemes.",label:"Your situation",privacy:"Do not type your name, Aadhaar number or phone number. Nothing you type is saved here. If the AI reader is on, your text is sent to the AI provider to be read.",go:"Find schemes",busy:"Reading…",example:"Use an example",known:"What we understood",fix:"Remove anything that is wrong.",remove:"Remove",more:"A few more details would help",update:"Update results",choose:"Choose",yes:"May qualify",ask:"Need more information",no:"Probably not",none:"No scheme can be confirmed yet. Answer the questions above.",why:"Rules checked",also:"Also check:",official:"Read the source",checked:"Rules checked on",search:"This rule was seen only in a search summary of the official page. Read the page before you rely on it.",news:"Based on a newspaper report. No official page was found.",note:"This is guidance, not a decision. Only the government office can confirm that you qualify.",fail:"Something went wrong. Please try again.",limit:"Too many requests. Please wait a minute.",words:"The AI reader is not available, so simple word matching was used. Please check the details below carefully.",
+eg:"I am a 45 year old widow in a village near Warangal, Telangana. I work on others' farms and earn about 7000 rupees a month. I have a white ration card and a bank account but no land."},
+hi:{askTitle:"योजना के बारे में पूछें",askHint:"जैसे: कौन से दस्तावेज़ चाहिए?",askGo:"पूछें",askAll:"किसी भी योजना के बारे में पूछें",askBusy:"आधिकारिक दस्तावेज़ों में खोज रहे हैं…",quotes:"आधिकारिक दस्तावेज़ से",nf:"हमारे पास मौजूद आधिकारिक दस्तावेज़ों में इसका साफ़ जवाब नहीं मिला। स्रोत पेज पढ़ें या कार्यालय से पूछें।",passages:"एआई जवाब उपलब्ध नहीं है। आधिकारिक दस्तावेज़ों के सबसे मिलते अंश (अंग्रेज़ी में):",not_ready:"आधिकारिक दस्तावेज़ अभी तैयार नहीं हैं।",title:"सरकारी योजनाएँ खोजें",intro:"अपनी स्थिति अपने शब्दों में लिखें। हम इसे केंद्र और तेलंगाना सरकार की योजनाओं के नियमों से मिलाते हैं।",label:"आपकी स्थिति",privacy:"अपना नाम, आधार नंबर या फ़ोन नंबर न लिखें। आपका लिखा यहाँ सहेजा नहीं जाता। एआई चालू होने पर आपका लिखा पढ़ने के लिए एआई सेवा को भेजा जाता है।",go:"योजनाएँ खोजें",busy:"पढ़ रहे हैं…",example:"उदाहरण देखें",known:"हमने यह समझा",fix:"जो गलत है उसे हटा दें।",remove:"हटाएँ",more:"कुछ और जानकारी से मदद मिलेगी",update:"परिणाम अपडेट करें",choose:"चुनें",yes:"पात्र हो सकते हैं",ask:"और जानकारी चाहिए",no:"शायद पात्र नहीं",none:"अभी किसी योजना की पुष्टि नहीं हुई। ऊपर के सवालों के जवाब दें।",why:"जाँचे गए नियम",also:"यह भी देखें (अंग्रेज़ी में):",official:"स्रोत पढ़ें",checked:"नियम जाँचने की तारीख",search:"यह नियम केवल आधिकारिक पेज के खोज सारांश में देखा गया। भरोसा करने से पहले पेज पढ़ें।",news:"यह अख़बार की खबर पर आधारित है। आधिकारिक पेज नहीं मिला।",note:"यह केवल मार्गदर्शन है, निर्णय नहीं। पात्रता की पुष्टि सरकारी कार्यालय ही कर सकता है।",fail:"कुछ गड़बड़ हुई। फिर कोशिश करें।",limit:"बहुत अधिक अनुरोध। एक मिनट रुकें।",words:"एआई उपलब्ध नहीं है, इसलिए सरल शब्द-मिलान का उपयोग हुआ। नीचे की जानकारी ध्यान से जाँचें।",
+eg:"मेरी उम्र 45 साल है और मैं विधवा महिला हूँ। वारंगल, तेलंगाना के पास गाँव में रहती हूँ। दूसरों के खेत में काम करके महीने में 7000 रुपये कमाती हूँ। मेरे पास राशन कार्ड और बैंक खाता है।"},
+te:{askTitle:"పథకం గురించి అడగండి",askHint:"ఉదాహరణకు: ఏ పత్రాలు కావాలి?",askGo:"అడగండి",askAll:"ఏ పథకం గురించైనా అడగండి",askBusy:"అధికారిక పత్రాల్లో వెతుకుతోంది…",quotes:"అధికారిక పత్రం నుండి",nf:"మా దగ్గర ఉన్న అధికారిక పత్రాల్లో దీనికి స్పష్టమైన సమాధానం దొరకలేదు. మూల పేజీ చదవండి లేదా కార్యాలయంలో అడగండి.",passages:"ఏఐ సమాధానం అందుబాటులో లేదు. అధికారిక పత్రాల్లో దగ్గరగా ఉన్న భాగాలు (ఇంగ్లీషులో):",not_ready:"అధికారిక పత్రాలు ఇంకా సిద్ధం కాలేదు.",title:"ప్రభుత్వ పథకాలు వెతకండి",intro:"మీ పరిస్థితిని మీ మాటల్లో రాయండి. కేంద్ర, తెలంగాణ ప్రభుత్వ పథకాల నియమాలతో పోల్చి చూస్తాం.",label:"మీ పరిస్థితి",privacy:"మీ పేరు, ఆధార్ నంబర్, ఫోన్ నంబర్ రాయకండి. మీరు రాసింది ఇక్కడ సేవ్ చేయం. ఏఐ ఆన్‌లో ఉంటే, చదవడానికి మీ మాటలు ఏఐ సేవకు పంపబడతాయి.",go:"పథకాలు వెతకండి",busy:"చదువుతోంది…",example:"ఉదాహరణ చూడండి",known:"మేము అర్థం చేసుకున్నది",fix:"తప్పుగా ఉన్నవి తీసేయండి.",remove:"తీసేయండి",more:"ఇంకొన్ని వివరాలు కావాలి",update:"ఫలితాలను అప్‌డేట్ చేయండి",choose:"ఎంచుకోండి",yes:"అర్హత ఉండవచ్చు",ask:"మరింత సమాచారం కావాలి",no:"అర్హత ఉండకపోవచ్చు",none:"ఇంకా ఏ పథకమూ నిర్ధారణ కాలేదు. పై ప్రశ్నలకు సమాధానం ఇవ్వండి.",why:"పరిశీలించిన నియమాలు",also:"ఇవి కూడా చూడండి (ఇంగ్లీషులో):",official:"మూలం చదవండి",checked:"నియమాలు పరిశీలించిన తేదీ",search:"ఈ నియమం అధికారిక పేజీ సెర్చ్ సారాంశంలో మాత్రమే కనిపించింది. నమ్మే ముందు పేజీ చదవండి.",news:"ఇది వార్తాపత్రిక కథనం ఆధారంగా ఉంది. అధికారిక పేజీ దొరకలేదు.",note:"ఇది సూచన మాత్రమే, నిర్ణయం కాదు. అర్హతను ప్రభుత్వ కార్యాలయమే నిర్ధారిస్తుంది.",fail:"ఏదో తప్పు జరిగింది. మళ్లీ ప్రయత్నించండి.",limit:"చాలా అభ్యర్థనలు వచ్చాయి. ఒక నిమిషం ఆగండి.",words:"ఏఐ అందుబాటులో లేదు కాబట్టి సాధారణ పదాల పోలిక వాడాం. కింది వివరాలు జాగ్రత్తగా చూడండి.",
+eg:"నా వయసు 45. నేను వితంతువును. తెలంగాణలో వరంగల్ దగ్గర గ్రామంలో ఉంటాను. వ్యవసాయ కూలీ పని చేసి నెలకు 7000 రూపాయలు సంపాదిస్తాను. రేషన్ కార్డు, బ్యాంకు ఖాతా ఉన్నాయి. భూమి లేదు."}};
+const NAMES={en:"English",hi:"हिन्दी",te:"తెలుగు"},$=id=>document.getElementById(id);
+let lang="en",facts=null,said="",notice="";
+function el(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e}
+function words(){const u=UI[lang];document.documentElement.lang=lang;document.title=u.title;$("title").textContent=u.title;$("intro").textContent=u.intro;$("textLabel").textContent=u.label;$("privacy").textContent=u.privacy;$("go").textContent=u.go;$("example").textContent=u.example;$("ask").replaceChildren(el("h2",u.askAll),askBox(null));
+$("langs").replaceChildren(...Object.keys(NAMES).map(k=>{const b=el("button",NAMES[k],"plain");b.type="button";b.lang=k;b.setAttribute("aria-pressed",k===lang);b.onclick=()=>{lang=k;words();if(facts)show()};return b}));say(notice)}
+function say(key){notice=key||"";$("message").hidden=!key;$("message").textContent=key?UI[lang][key]:""}
+async function post(url,body){const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});if(!r.ok)throw new Error(r.status===429?"limit":"fail");return r.json()}
+$("example").onclick=()=>{$("text").value=UI[lang].eg;$("text").focus()};
+$("form").onsubmit=async e=>{e.preventDefault();$("go").disabled=true;$("go").textContent=UI[lang].busy;say("");
+try{const d=await post("/api/read",{text:$("text").value});if(d.language!=="en"||lang==="en")lang=d.language;facts=d.facts;said=d.text;words();say(d.method==="words"?"words":"");await show()}catch(x){say(x.message in UI.en?x.message:"fail")}
+$("go").disabled=false;$("go").textContent=UI[lang].go};
+function control(q){const box=el("div",null,"field"),l=el("label",q.label);l.htmlFor="q-"+q.name;let i;
+if(q.options.length){i=el("select");i.append(new Option(UI[lang].choose,""));q.options.forEach((o,n)=>i.append(new Option(o.label,n)))}else{i=el("input");i.type="number";i.min=0;i.step=q.kind==="float"?"0.01":"1";i.inputMode="decimal"}
+i.id="q-"+q.name;box.append(l,i);return{box,read:()=>i.value===""?undefined:q.options.length?(v=>q.kind==="list"?[v]:v)(q.options[+i.value].value):Number(i.value)}}
+function card(s){const u=UI[lang],c=el("article",null,"scheme");c.append(el("h3",s.name),el("p",s.benefit));
+if(s.source_check!=="page")c.append(el("p",u[s.source_check],"warn soft"));
+const d=el("details"),ul=el("ul");d.append(el("summary",u.why));s.lines.forEach(x=>ul.append(el("li",(x.ok===true?"✓ ":x.ok===false?"✗ ":"? ")+x.text,x.ok===true?"yes":x.ok===false?"no":"asks")));d.append(ul);if(s.status==="no")d.open=true;
+const also=el("p",null,"soft");also.append(el("strong",u.also+" "));const at=el("span",s.also_check);at.lang="en";also.append(at);
+const src=el("p",null,"soft"),a=el("a",u.official);a.href=s.source;a.target="_blank";a.rel="noopener noreferrer";src.append(a,` · ${u.checked} ${s.last_checked}`);const ad=el("details");ad.append(el("summary",u.askTitle),askBox(s.id));c.append(d,ad,also,src);return c}
+function askBox(id){const u=()=>UI[lang],f=el("form"),row=el("div",null,"q"),i=el("input"),b=el("button",u().askGo,"plain"),r=el("div");i.type="text";i.required=true;i.minLength=3;i.maxLength=300;i.placeholder=u().askHint;i.setAttribute("aria-label",u().askTitle);r.setAttribute("aria-live","polite");row.append(i,b);f.append(row,r);
+f.onsubmit=async e=>{e.preventDefault();b.disabled=true;r.replaceChildren(el("p",u().askBusy,"soft"));try{const d=await post("/api/ask",{question:i.value,scheme_id:id,lang}),o=[];
+const quote=(t,x)=>{const q=el("blockquote",t);q.lang="en";const a=el("a",x.title);a.href=x.url;a.target="_blank";a.rel="noopener noreferrer";q.append(el("br"),a);return q};
+if(d.status==="answered")o.push(el("p",d.answer),el("p",u().quotes+":","soft"),...d.quotes.map(x=>quote("“"+x.quote+"”",x)));
+else if(d.status==="passages")o.push(el("p",u().passages,"soft"),...d.passages.map(x=>quote("… "+x.text+" …",x)));
+else o.push(el("p",d.status==="not_ready"?u().not_ready:u().nf));r.replaceChildren(...o)}catch(x){r.replaceChildren(el("p",u()[x.message]||u().fail))}b.disabled=false};return f}
+async function show(){let d;try{d=await post("/api/match",{facts,text:said,lang})}catch(x){return say("fail")}
+facts=d.facts;const u=UI[lang],out=[];
+if(d.known.length){out.push(el("h2",u.known),el("p",u.fix,"soft"));const ul=el("ul",null,"facts");d.known.forEach(k=>{const li=el("li",`${k.label}: ${k.value}`),b=el("button","×");b.type="button";b.setAttribute("aria-label",`${u.remove}: ${k.label}`);b.onclick=()=>{delete facts[k.name];show()};li.append(b);ul.append(li)});out.push(ul)}
+if(d.questions.length){const f=el("form",null,"ask"),cs=d.questions.map(q=>[q.name,control(q)]);f.append(el("h3",u.more),...cs.map(c=>c[1].box));const b=el("button",u.update,"main");f.append(b);f.onsubmit=e=>{e.preventDefault();cs.forEach(([n,c])=>{const v=c.read();if(v!==undefined)facts[n]=v});show()};out.push(f)}
+out.push(el("p",u.note,"warn"),el("h2",`${u.yes} (${d.results.yes.length})`,"yes"));
+out.push(...(d.results.yes.length?d.results.yes.map(card):[el("p",u.none)]));
+for(const k of["ask","no"])if(d.results[k].length){const x=el("details");x.append(el("summary",`${u[k]} (${d.results[k].length})`),...d.results[k].map(card));if(k==="ask"&&!d.results.yes.length)x.open=true;out.push(x)}
+$("out").replaceChildren(...out)}
+words();
+</script>
+</body>
+</html>
