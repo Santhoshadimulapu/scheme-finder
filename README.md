@@ -38,9 +38,11 @@ The test data is 36 made-up people, each written in three languages (108 message
 
 | Final test, 72 messages | Suggested schemes that were right | Right schemes that were found |
 |---|---|---|
-| Keyword search only (top 8) | 15.6% (90/576) | 46.9% (90/192) |
-| Word matching + rules, no AI | 97.0% (159/164) | 82.8% (159/192) |
-| AI reader + rules (`openai/gpt-oss-120b`), first 55 messages only | 96.8% (151/156) | 95.0% (151/159) |
+| Keyword search only (top 8) | 15.3% (88/576) | 48.1% (88/183) |
+| Word matching + rules, no AI (first run) | 97.0% (159/164) | 82.8% (159/192) |
+| **AI reader + rules** (`openai/gpt-oss-120b`) | **97.2% (174/179)** | **95.1% (174/183)** |
+
+With AI, the share of right schemes found was 98% in English, 95% in Hindi and 92% in Telugu.
 
 **Finding the right official passage** (16 final questions in three languages, top 5 passages, all documents searched):
 
@@ -50,11 +52,19 @@ The test data is 36 made-up people, each written in three languages (108 message
 | Meaning only | 13/16 | 14/16 | 14/16 | 41/48 |
 | All three rankings | 14/16 | 14/16 | 14/16 | **42/48** |
 
-This was run once on questions not used for tuning. The quality of the written AI answers has not been measured yet.
+This was run once on questions not used for tuning.
+
+**Written AI answers** (16 final questions, one language each, plus 6 off-topic questions):
+
+- 12 of 16 cited a passage from the right scheme that contained the expected fact.
+- Of the other 4, one was declined, two were correct but incomplete, and one missed the point: it gave the interest cap on education loans instead of the 3% interest support.
+- All 6 off-topic questions were refused.
+
+The quote and number checks cannot catch an answer that is true but does not answer the question. All answers are in `eval/answers_final.jsonl`. Reading them is also how the PMAY-Gramin error was found.
 
 Read these numbers with care:
 
-- The AI row is partial: 17 of the 72 messages are still to be scored because of a daily AI limit, so it is not yet directly comparable with the rows above.
+- After these runs, two schemes were corrected: PMAY-Gramin and PM crop insurance are not currently run in Telangana. The AI and keyword rows were rescored from the same saved replies (before: 183/188 right and 183/192 found). The word-matching row still uses the rules from before that change, so its total is 192 instead of 183.
 - One author wrote the messages, the word patterns and the rules, so real messages will be harder.
 - The "right" schemes are what the rules give for the correct facts. This measures reading and matching. The rules are checked separately by hand-worked cases for all 52 schemes in `tests/test_rules.py`.
 - The word-matching row is its first and only unseen run (`eval/first_run_word_matching.json`). Errors seen there, such as "B.Sc" being read as "SC" in Hindi and Telugu, were fixed afterwards, so running it again gives a higher score that is no longer a fair test.

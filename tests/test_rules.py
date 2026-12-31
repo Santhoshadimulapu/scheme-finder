@@ -13,7 +13,7 @@ TG = {"state": "telangana"}
 FARM = {"occupations": ["farmer"], "land_owner": True}
 OWNER = {**FARM, "income_tax_payer": False, "govt_employee_family": False}
 WORKER = {"occupations": ["daily_wage"], "age": 30, "personal_monthly_income": 15000, "epf_esi_nps": False, "income_tax_payer": False}
-KUTCHA = {"owns_pucca_house": False, "area": "rural", "personal_monthly_income": 15000, "income_tax_payer": False, "govt_employee_family": False}
+KUTCHA = {"state": "other", "owns_pucca_house": False, "area": "rural", "personal_monthly_income": 15000, "income_tax_payer": False, "govt_employee_family": False}
 RURAL_POOR = {**TG, "area": "rural", "family_income": 149999}
 TRAIN = {"wants_training": True, "area": "rural", "bpl": True}
 
@@ -21,7 +21,7 @@ TRAIN = {"wants_training": True, "area": "rural", "bpl": True}
 CASES = [
     ("pm-kisan", OWNER, "yes"), ("pm-kisan", {**OWNER, "income_tax_payer": True}, "no"), ("pm-kisan", FARM, "ask"), ("pm-kisan", {"age": 40}, "hidden"),
     ("pm-kmy", {**FARM, "age": 40, "land_acres": 4.9, "epf_esi_nps": False}, "yes"), ("pm-kmy", {**FARM, "age": 41}, "no"), ("pm-kmy", {**FARM, "land_acres": 5}, "no"),
-    ("pmfby", {"occupations": ["farmer"], "land_owner": False}, "yes"), ("pmfby", {"occupations": ["weaver"]}, "hidden"),
+    ("pmfby", {"state": "other", "occupations": ["farmer"], "land_owner": False}, "yes"), ("pmfby", {**TG, "occupations": ["farmer"]}, "no"), ("pmfby", {"occupations": ["weaver"]}, "hidden"),
     ("kcc", {"occupations": ["farmer"], "land_owner": False}, "yes"), ("kcc", {"occupations": ["salaried"]}, "hidden"),
     ("tg-rythu-bharosa", {**FARM, **TG}, "yes"), ("tg-rythu-bharosa", {**FARM, "state": "other"}, "no"), ("tg-rythu-bharosa", {**TG, "occupations": ["farmer"], "land_owner": False}, "no"),
     ("tg-atmeeya-bharosa", {**TG, "occupations": ["farm_labourer"], "area": "rural", "land_owner": False, "has_job_card": True}, "yes"), ("tg-atmeeya-bharosa", {**TG, "occupations": ["farm_labourer"], "land_owner": True}, "no"),
@@ -58,7 +58,7 @@ CASES = [
     ("tg-kalyana-lakshmi", {**TG, "marriage_planned": True, "social_category": "SC", "family_income": 200000}, "yes"), ("tg-kalyana-lakshmi", {**TG, "marriage_planned": True, "social_category": "OBC", "minority": False, "area": "rural", "family_income": 150001}, "no"),
     ("tg-kalyana-lakshmi", {**TG, "marriage_planned": True, "social_category": "OBC", "area": "urban", "family_income": 200000}, "yes"),
     ("pmay-urban", {"owns_pucca_house": False, "area": "urban", "family_income": 900000}, "yes"), ("pmay-urban", {"owns_pucca_house": False, "area": "rural"}, "no"),
-    ("pmay-gramin", KUTCHA, "yes"), ("pmay-gramin", {**KUTCHA, "personal_monthly_income": 15001}, "no"), ("pmay-gramin", {**KUTCHA, "owns_pucca_house": True}, "hidden"),
+    ("pmay-gramin", KUTCHA, "yes"), ("pmay-gramin", {**KUTCHA, **TG}, "no"), ("pmay-gramin", {**KUTCHA, "personal_monthly_income": 15001}, "no"), ("pmay-gramin", {**KUTCHA, "owns_pucca_house": True}, "hidden"),
     ("pm-surya-ghar", {"owns_house": True}, "yes"), ("pm-surya-ghar", {"owns_house": False}, "hidden"),
     ("tg-gruha-jyothi", {**TG, "bpl": True, "electricity_units": 200}, "yes"), ("tg-gruha-jyothi", {**TG, "bpl": True, "electricity_units": 201}, "no"),
     ("adip", {"disability_percent": 40, "family_income": 360000}, "yes"), ("adip", {"disability_percent": 40, "family_income": 360001}, "no"),

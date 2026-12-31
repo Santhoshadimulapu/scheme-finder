@@ -1,0 +1,112 @@
+{
+ "split": "test",
+ "reader": "ai",
+ "model": "openai/gpt-oss-120b",
+ "messages_scored": 72,
+ "messages_total": 72,
+ "messages_with_no_facts": 0,
+ "all": {
+  "facts": {
+   "precision": 0.953,
+   "recall": 0.966,
+   "correct": 368,
+   "returned": 386,
+   "expected": 381,
+   "wrong_per_message": 0.25
+  },
+  "schemes": {
+   "precision": 0.972,
+   "recall": 0.951,
+   "correct": 174,
+   "returned": 179,
+   "expected": 183,
+   "wrong_per_message": 0.07
+  },
+  "keyword_search_only": {
+   "precision": 0.153,
+   "recall": 0.481,
+   "correct": 88,
+   "returned": 576,
+   "expected": 183,
+   "wrong_per_message": 6.78
+  }
+ },
+ "en": {
+  "facts": {
+   "precision": 0.976,
+   "recall": 0.976,
+   "correct": 124,
+   "returned": 127,
+   "expected": 127,
+   "wrong_per_message": 0.12
+  },
+  "schemes": {
+   "precision": 0.968,
+   "recall": 0.984,
+   "correct": 60,
+   "returned": 62,
+   "expected": 61,
+   "wrong_per_message": 0.08
+  },
+  "keyword_search_only": {
+   "precision": 0.135,
+   "recall": 0.426,
+   "correct": 26,
+   "returned": 192,
+   "expected": 61,
+   "wrong_per_message": 6.92
+  }
+ },
+ "hi": {
+  "facts": {
+   "precision": 0.947,
+   "recall": 0.976,
+   "correct": 124,
+   "returned": 131,
+   "expected": 127,
+   "wrong_per_message": 0.29
+  },
+  "schemes": {
+   "precision": 0.983,
+   "recall": 0.951,
+   "correct": 58,
+   "returned": 59,
+   "expected": 61,
+   "wrong_per_message": 0.04
+  },
+  "keyword_search_only": {
+   "precision": 0.161,
+   "recall": 0.508,
+   "correct": 31,
+   "returned": 192,
+   "expected": 61,
+   "wrong_per_message": 6.71
+  }
+ },
+ "te": {
+  "facts": {
+   "precision": 0.938,
+   "recall": 0.945,
+   "correct": 120,
+   "returned": 128,
+   "expected": 127,
+   "wrong_per_message": 0.33
+  },
+  "schemes": {
+   "precision": 0.966,
+   "recall": 0.918,
+   "correct": 56,
+   "returned": 58,
+   "expected": 61,
+   "wrong_per_message": 0.08
+  },
+  "keyword_search_only": {
+   "precision": 0.161,
+   "recall": 0.508,
+   "correct": 31,
+   "returned": 192,
+   "expected": 61,
+   "wrong_per_message": 6.71
+  }
+ }
+}

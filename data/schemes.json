@@ -127,8 +127,14 @@
     ]
    ]
   ],
-  "rules": [],
-  "also_check": "Your state must be taking part, and your crop and area must be notified for this season. Tenant farmers need tenancy or sowing papers.",
+  "rules": [
+   [
+    "state",
+    "eq",
+    "other"
+   ]
+  ],
+  "also_check": "Telangana left this scheme in 2020. Newspapers reported in December 2026 that it plans to rejoin from the next Kharif season, so farmers there should ask the Mandal Agriculture Office. In other states, your state must be taking part, and your crop and area must be notified for this season. Tenant farmers need tenancy or sowing papers.",
   "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304549",
   "source_check": "page",
   "last_checked": "2026-12-28",
@@ -1930,6 +1936,11 @@
   ],
   "rules": [
    [
+    "state",
+    "eq",
+    "other"
+   ],
+   [
     "area",
     "eq",
     "rural"
@@ -1950,13 +1961,14 @@
     false
    ]
   ],
-  "also_check": "Families with a car or tractor, a Kisan Credit Card limit of ₹50,000 or more, or larger land holdings are excluded. Houses go to people on the government's survey list.",
+  "also_check": "The ministry said in December 2024 that Telangana was not running this scheme. The state has since asked to join, so people there should ask at the Gram Panchayat, also about Indiramma Indlu. Families with a car or tractor, a Kisan Credit Card limit of ₹50,000 or more, or larger land holdings are excluded. Houses go to people on the government's survey list.",
   "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2080091",
   "source_check": "page",
   "last_checked": "2026-12-28",
   "proof": [
    "Rs\\.15,000 per month",
-   "2.5 acres or more"
+   "2.5 acres or more",
+   "Telangana and Puducherry are not implementing"
   ],
   "keywords": "house home village घर मकान गाँव ఇల్లు గ్రామం"
  },

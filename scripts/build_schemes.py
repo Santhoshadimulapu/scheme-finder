@@ -14,6 +14,7 @@ from pathlib import Path
 LAST_CHECKED = "2026-12-28"
 PIB = "https://www.pib.gov.in/PressReleasePage.aspx?PRID="
 TG = ["state", "eq", "telangana"]
+NOT_TG = ["state", "eq", "other"]  # central schemes that Telangana does not run at the moment
 FARMER = ["occupations", "any", ["farmer"]]
 POST10 = ["class_11_12", "diploma", "ug", "pg"]
 LOW_INCOME_TG = {"any": [{"all": [["area", "eq", "rural"], ["family_income", "lt", 150000]]},
@@ -51,7 +52,7 @@ add("pm-kmy", "pension", ("PM Kisan Maandhan (farmer pension)", "पीएम �
     "https://pmkmy.gov.in/page/faq", "search", ["18 to 40", "2 hectare"], "farmer pension old age किसान पेंशन రైతు పెన్షన్")
 add("pmfby", "farming", ("PM Fasal Bima Yojana (crop insurance)", "पीएम फसल बीमा योजना", "పీఎం ఫసల్ బీమా యోజన (పంట బీమా)"),
     ("Crop insurance at a low premium against natural losses", "प्राकृतिक नुकसान पर कम प्रीमियम में फसल बीमा", "ప్రకృతి నష్టాలకు తక్కువ ప్రీమియంతో పంట బీమా"),
-    [FARMER], [], "Your state must be taking part, and your crop and area must be notified for this season. Tenant farmers need tenancy or sowing papers.",
+    [FARMER], [NOT_TG], "Telangana left this scheme in 2020. Newspapers reported in December 2026 that it plans to rejoin from the next Kharif season, so farmers there should ask the Mandal Agriculture Office. In other states, your state must be taking part, and your crop and area must be notified for this season. Tenant farmers need tenancy or sowing papers.",
     PIB + "2304549", "page", ["tenant farmers and sharecroppers", "insurable interest"], "crop insurance loss flood drought फसल बीमा सूखा కరువు పంట బీమా నష్టం")
 add("kcc", "farming", ("Kisan Credit Card", "किसान क्रेडिट कार्ड", "కిసాన్ క్రెడిట్ కార్డ్"),
     ("Low-interest crop loan from a bank", "बैंक से कम ब्याज पर फसल ऋण", "బ్యాంకు నుండి తక్కువ వడ్డీకి పంట రుణం"),
@@ -198,9 +199,9 @@ add("pmay-urban", "housing", ("PM Awas Yojana - Urban 2.0", "पीएम आव
     PIB + "2043924", "page", ["no pucca house anywhere", "₹9 lakh"], "house home build rent घर मकान ఇల్లు గృహం అద్దె")
 add("pmay-gramin", "housing", ("PM Awas Yojana - Gramin", "पीएम आवास योजना - ग्रामीण", "పీఎం ఆవాస్ యోజన - గ్రామీణ్"),
     ("₹1.2 lakh to build a house in a village", "गाँव में घर बनाने के लिए ₹1.2 लाख", "గ్రామంలో ఇల్లు కట్టుకోవడానికి ₹1.2 లక్షలు"),
-    [["owns_pucca_house", "eq", False]], [["area", "eq", "rural"], ["personal_monthly_income", "lte", 15000], ["income_tax_payer", "eq", False], ["govt_employee_family", "eq", False]],
-    "Families with a car or tractor, a Kisan Credit Card limit of ₹50,000 or more, or larger land holdings are excluded. Houses go to people on the government's survey list.",
-    "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2080091", "page", [r"Rs\.15,000 per month", "2.5 acres or more"], "house home village घर मकान गाँव ఇల్లు గ్రామం")
+    [["owns_pucca_house", "eq", False]], [NOT_TG, ["area", "eq", "rural"], ["personal_monthly_income", "lte", 15000], ["income_tax_payer", "eq", False], ["govt_employee_family", "eq", False]],
+    "The ministry said in December 2024 that Telangana was not running this scheme. The state has since asked to join, so people there should ask at the Gram Panchayat, also about Indiramma Indlu. Families with a car or tractor, a Kisan Credit Card limit of ₹50,000 or more, or larger land holdings are excluded. Houses go to people on the government's survey list.",
+    "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2080091", "page", [r"Rs\.15,000 per month", "2.5 acres or more", "Telangana and Puducherry are not implementing"], "house home village घर मकान गाँव ఇల్లు గ్రామం")
 add("pm-surya-ghar", "housing", ("PM Surya Ghar (rooftop solar)", "पीएम सूर्य घर (छत पर सोलर)", "పీఎం సూర్య ఘర్ (ఇంటి పైకప్పు సోలార్)"),
     ("Up to ₹78,000 subsidy for solar panels on your roof", "छत पर सोलर पैनल के लिए ₹78,000 तक सब्सिडी", "ఇంటి పైకప్పుపై సోలార్ ప్యానెల్స్‌కు ₹78,000 వరకు సబ్సిడీ"),
     [["owns_house", "eq", True]], [], "The roof must suit solar panels, you need an electricity connection, and you must not have taken another solar subsidy.", PIB + "2010674", "page", ["Must own a house with a roof"], "solar electricity bill roof बिजली सोलर కరెంట్ సోలార్ బిల్లు")
